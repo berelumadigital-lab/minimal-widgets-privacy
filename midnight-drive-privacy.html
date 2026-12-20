@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="How the standalone Midnight Drive Android app handles profiles, driving logs, signatures, encrypted backups and PDF reports.">
+  <title>Privacy policy · Midnight Drive · Bereluma Digital</title>
+  <style>
+    :root { color-scheme: dark; --mint: #72efd9; --ink: #090f1b; --muted: #bdcbe0; --rule: #2c3d54; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--ink); color: #f4f8ff; font: 1.075rem/1.65 system-ui, sans-serif; overflow-wrap: anywhere; }
+    header, main, footer { max-width: 47rem; margin: auto; padding-inline: clamp(1rem, 5vw, 3rem); }
+    header { padding-block: 2.3rem; display: flex; gap: .8rem; align-items: center; font-size: 1.3rem; font-weight: 750; }
+    svg { flex: none; width: 3.1rem; height: auto; fill: var(--mint); }
+    span, a { color: var(--mint); }
+    a { text-underline-offset: .22em; text-decoration-thickness: .08em; }
+    a:focus-visible { outline: .18rem solid white; outline-offset: .24rem; }
+    h1, h2 { line-height: 1.18; margin: 0; text-wrap: balance; }
+    h1 { font-size: clamp(2.2rem, 7vw, 3.6rem); letter-spacing: -.04em; }
+    h2 { font-size: 1.35rem; }
+    p { margin: .7rem 0 0; color: var(--muted); }
+    .scope { color: #f4f8ff; font-size: 1.17rem; margin: 1.3rem 0; }
+    nav { display: flex; flex-wrap: wrap; column-gap: 1.45rem; margin: 0 0 1.6rem; }
+    nav a, li a, footer a { display: inline-block; padding-block: .68rem; }
+    section, footer { border-top: 1px solid var(--rule); padding-block: 1.65rem; }
+    #questions { background: #121d2f; padding: 1.35rem; border: 1px solid var(--rule); border-radius: 1rem; margin-block: .8rem 2rem; }
+    ul { list-style: none; padding: 0; margin: 1rem 0 0; }
+    footer { font-size: .95rem; color: var(--muted); }
+    @media print { body, p, .scope, footer, span, a { background: white; color: black; } nav, footer a, svg { display: none; } #questions { background: white; } section { break-inside: avoid; } }
+  </style>
+</head>
+<body id="top">
+  <header>
+    <svg viewBox="155 215 400 260" aria-hidden="true" focusable="false">
+        <path d="M367,225 C411,229 436,241 436,256 C436,273 403,281 361,292 C286,311 221,333 201,374 C184,406 202,434 239,466 L197,466 C168,434 153,406 177,370 C206,327 286,305 357,287 C399,277 428,269 428,254 C428,242 402,231 367,225 Z"/>
+        <path d="M367,225 C425,227 482,240 492,260 C506,287 458,302 418,319 C382,334 365,347 381,365 C402,389 491,416 547,467 L505,467 C463,423 401,406 369,379 C340,354 352,335 382,319 C416,301 466,291 476,275 C492,251 434,230 367,225 Z"/>
+        <path d="M313,418 L337,418 L386,463 L352,464 Z"/>
+        <path d="M284,359 L300,359 C299,371 304,382 312,391 L291,391 C284,381 281,370 284,359 Z"/>
+        <path d="M292,342 C299,333 310,326 319,322 L333,323 C321,330 313,336 307,342 Z"/>
+        <path d="M348,309 L381,299 L391,301 L357,312 Z"/>
+        <path d="M403,291 L418,286 L427,287 L410,294 Z"/>
+        <path d="M437,276 C446,272 450,268 450,264 L456,265 C453,272 449,276 442,279 Z"/>
+        <path d="M449,259 C450,254 445,249 435,246 L440,246 C450,250 455,254 455,260 Z"/>
+    </svg>
+    <div>Midnight <span>Drive</span></div>
+  </header>
+  <main>
+    <h1>Privacy policy</h1>
+    <p class="scope">This policy covers the standalone Android release of Midnight Drive. You can keep a driving log without an account. Bereluma Digital does not receive your log, sell personal data or run a cloud sync service for this release.</p>
+    <nav aria-label="Jump to a topic">
+      <a href="#storage">Storage</a><a href="#backup">Backups</a><a href="#reports">PDFs</a>
+      <a href="#delete">Deletion</a><a href="#questions">Privacy questions</a>
+    </nav>
+    <section id="profiles">
+      <h2>What you enter</h2>
+      <p>Learner profiles can include a name or nickname, goals, state pathway and licensing stage dates. Vehicle names and supervisor profiles, including names and relationships, help identify who drove with whom. Enter only what you need and get permission before saving someone else’s details.</p>
+    </section>
+    <section id="drives">
+      <h2>Drives and approvals</h2>
+      <p>The app uses dates, timer activity, driving and night minutes, mileage, weather, practice details and notes to calculate progress and create reports. A drive can include supervisor details, approval history and an optional handwritten signature linked to the approved trip. Signatures are sensitive. Review the trip with the signer before saving or sharing it.</p>
+    </section>
+    <section id="storage">
+      <h2>Where information stays</h2>
+      <p>The app keeps your draft, profiles, log, settings and signature files in Android’s app-private storage on this device. Android restricts access to that storage. The live log is not a password-encrypted backup. Anyone who can open the app on your unlocked device may see it. Protect the device with a screen lock.</p>
+    </section>
+    <section id="reminders">
+      <h2>Reminders and connections</h2>
+      <p>If you enable reminders, the app uses local timer and pause information. An optional disconnect reminder uses Android Auto connection status. Notifications can show drive status on your lock screen, depending on Android settings. You can turn reminders off in the app and manage notifications in Android settings.</p>
+    </section>
+    <section id="tracking">
+      <h2>No tracking or family sync</h2>
+      <p>The standalone release does not include Family Connection, record or transmit GPS routes, serve advertising or use analytics SDKs. The Family tab manages profiles on this device. Android, Google Play and other apps have their own privacy settings and policies.</p>
+    </section>
+    <section id="backup">
+      <h2>Encrypted backups</h2>
+      <p>When you choose Backup &amp; Restore, the app can create a password-encrypted .mdbackup file with all learners, vehicles, supervisors, completed drives, approvals, referenced signatures, requirements and selected settings. Finish or discard an active or paused drive first. Unfinished setup and temporary reports are excluded. The app does not save your backup password. Bereluma Digital cannot recover it.</p>
+    </section>
+    <section id="restore">
+      <h2>Saving and restoring</h2>
+      <p>You choose where to save the backup. A file provider may sync it to cloud storage. Keep the file and password separately. A compatible backup and the correct password are required. Previewing does not change the log. Confirming a restore replaces the current dataset without merging it. Later edits can be lost, and older deleted records can return. Save a current backup first.</p>
+    </section>
+    <section id="reports">
+      <h2>PDFs and external apps</h2>
+      <p>When you save, print or share a report, the PDF can include names, trip details, notes and signatures. PDFs are not protected by your backup password. Preview the report and check your options and destination first. A recipient, print service or file provider may retain or forward copies. Opening a licensing link sends the address to your browser. The app does not attach your log. External sites and services handle information under their own policies.</p>
+    </section>
+    <section id="delete">
+      <h2>Deleting records</h2>
+      <p>Use the relevant edit screen to delete a drive or learner. Deleting a learner also removes their drives from the active log. Removing a supervisor or vehicle profile does not erase details already recorded on trips. The app cleans up unreferenced signature files after a saved deletion and retries on startup. Cancel setup and confirm discard to remove an unfinished draft.</p>
+    </section>
+    <section id="retention">
+      <h2>Retention and recovery copies</h2>
+      <p>Records remain locally until you remove or replace them or clear the app’s storage. For recovery, the app may retain a previous dataset, older local files and a copy from the time of restoration. Temporary reports and encrypted backup files may remain in the app cache until cleaned up. Deleting a record is not a secure wipe.</p>
+    </section>
+    <section id="erase">
+      <h2>Removing local data</h2>
+      <p>Clearing Midnight Drive’s storage in Android settings removes its private data, including local recovery copies. This can permanently erase your only log. Keep a verified backup first if you want to restore it. Delete exported files separately from the destinations you chose. The app cannot recall copies held by others.</p>
+    </section>
+    <section id="questions">
+      <h2>Privacy questions</h2>
+      <p>To contact Bereluma Digital about privacy, email <a href="mailto:berelumadigital@gmail.com">berelumadigital@gmail.com</a> or open Midnight Drive’s Google Play listing and select App support. Avoid sending learner details, signatures, backups or passwords with your question.</p>
+    </section>
+    <section id="licensing">
+      <h2>Licensing sources</h2>
+      <p>Midnight Drive is independently developed by Bereluma Digital. It is not affiliated with any DMV or government agency and does not represent one.</p>
+      <p>Use your log to track practice. Requirements can change and may depend on age, permit stage, supervision and training. Confirm current rules and forms with your licensing agency. Progress in Midnight Drive does not establish eligibility. A PDF or signature from the app may not be accepted as proof.</p>
+      <ul>
+        <li><a href="https://www.usa.gov/state-motor-vehicle-services">Find your state’s motor vehicle agency</a></li>
+        <li><a href="https://www.dmv.ca.gov/portal/teen-drivers/">California DMV · Teen Driver Roadmap</a></li>
+        <li><a href="https://law.lis.virginia.gov/vacode/title46.2/chapter3/section46.2-335/">Virginia law · Learner’s permit requirements</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer>Midnight Drive · Bereluma Digital<br><a href="#top">Back to top</a></footer>
+</body>
+</html>

@@ -1,0 +1,1676 @@
+{
+  "title": "Midnight Drive licensing sources",
+  "publisher": "Bereluma Digital",
+  "verifiedOn": "2026-12-22",
+  "notice": "Midnight Drive is independently developed by Bereluma Digital. It is not affiliated with any DMV or government agency and does not represent one.",
+  "scope": "Selected supervised driving pathways for passenger vehicles. Verify current rules, eligible supervisors and required forms with the licensing agency. A missing target does not mean zero hours. A completed goal does not establish license eligibility.",
+  "directory": {
+    "title": "Find a motor vehicle agency on USA.gov",
+    "url": "https://www.usa.gov/state-motor-vehicle-services",
+    "format": "Web",
+    "publisherType": "Government"
+  },
+  "jurisdictions": [
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "pathways": [
+        {
+          "id": "al_logged_practice_route",
+          "label": "Logged practice route",
+          "totalHours": 50,
+          "nightHours": null,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Check the state education certificate alternative before selecting the log route.",
+          "links": [
+            {
+              "title": "ALEA graduated driver licensing",
+              "url": "https://www.alea.gov/dps/driver-license/license-and-id-cards/graduated-driver-license",
+              "format": "Web",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ],
+      "also": {
+        "title": "ALEA certification form DL-31",
+        "url": "https://www.alea.gov/sites/default/files/inline-files/DL-31.pdf",
+        "format": "PDF",
+        "publisherType": "Government"
+      }
+    },
+    {
+      "code": "AK",
+      "name": "Alaska",
+      "pathways": [
+        {
+          "id": "ak_provisional_license",
+          "label": "Provisional license",
+          "totalHours": 40,
+          "nightHours": null,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "conditions",
+          "note": "Ten hours must involve challenging conditions such as darkness or harsh weather.",
+          "links": [
+            {
+              "title": "Alaska DOT teen driving guidance",
+              "url": "https://dot.alaska.gov/dmio/hwysafety/teens.shtml",
+              "format": "Web",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AZ",
+      "name": "Arizona",
+      "pathways": [
+        {
+          "id": "az_standard_parent_certification",
+          "label": "Standard parent certification",
+          "totalHours": 30,
+          "nightHours": 10,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Class G passenger vehicle. Check approved course alternatives.",
+          "links": [
+            {
+              "title": "Arizona Revised Statutes § 28-3174",
+              "url": "https://www.azleg.gov/ars/28/03174.htm",
+              "format": "Web",
+              "publisherType": "Government"
+            }
+          ]
+        },
+        {
+          "id": "az_qualifying_traffic_survival_or_defensive_driving_course",
+          "label": "Qualifying traffic survival or defensive driving course",
+          "totalHours": 20,
+          "nightHours": 6,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Only for the specific qualifying course identified by ADOT.",
+          "links": [
+            {
+              "title": "Arizona Revised Statutes § 28-3174",
+              "url": "https://www.azleg.gov/ars/28/03174.htm",
+              "format": "Web",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "pathways": [
+        {
+          "id": "ar_custom_practice_target",
+          "label": "Custom practice target",
+          "totalHours": null,
+          "nightHours": null,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "custom",
+          "note": "The guide describes a supervision period. A statewide numeric practice minimum was not established.",
+          "links": [
+            {
+              "title": "Arkansas State Police driver manual · graduated licenses",
+              "url": "https://www.dps.arkansas.gov/wp-content/uploads/Arkansas-DL-Manual-English_September2024-09242024.pdf#page=15",
+              "format": "PDF",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "CA",
+      "name": "California",
+      "pathways": [
+        {
+          "id": "ca_minor_permit_practice",
+          "label": "Minor permit practice",
+          "totalHours": 50,
+          "nightHours": 10,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Log practice with a qualifying adult. Check separate professional training requirements.",
+          "links": [
+            {
+              "title": "California DMV teen driver roadmap",
+              "url": "https://www.dmv.ca.gov/portal/teen-drivers/",
+              "format": "Web",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "CO",
+      "name": "Colorado",
+      "pathways": [
+        {
+          "id": "co_permit_holder_under_18",
+          "label": "Permit holder under 18",
+          "totalHours": 50,
+          "nightHours": 10,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Supervised log. Check age-specific training conditions.",
+          "links": [
+            {
+              "title": "Colorado HB 25-1076 · supervised driving log",
+              "url": "https://content.leg.colorado.gov/sites/default/files/2025a_1076_signed.pdf#page=6",
+              "format": "PDF",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "CT",
+      "name": "Connecticut",
+      "pathways": [
+        {
+          "id": "ct_teen_practice",
+          "label": "Teen practice",
+          "totalHours": 40,
+          "nightHours": null,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Use the behind-the-wheel practice total. Check course credits for the selected training route.",
+          "links": [
+            {
+              "title": "Connecticut DMV teen training options",
+              "url": "https://portal.ct.gov/DMV/licenses-permits-ids/teen-drivers-license/driver-training-for-teens",
+              "format": "Web",
+              "publisherType": "Government"
+            },
+            {
+              "title": "Connecticut driver’s manual",
+              "url": "https://portal.ct.gov/dmv/-/media/DMV/DMV-PDFs/Drivers-Manual-English.pdf#page=32",
+              "format": "PDF",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "DE",
+      "name": "Delaware",
+      "pathways": [
+        {
+          "id": "de_level_one_learner",
+          "label": "Level One learner",
+          "totalHours": 50,
+          "nightHours": 10,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "For the supervised phase before independent driving.",
+          "links": [
+            {
+              "title": "Delaware Code, Title 21 · Level One permit",
+              "url": "https://delcode.delaware.gov/title21/Title21.pdf#page=125",
+              "format": "PDF",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ],
+      "also": {
+        "title": "Delaware Code · learner permits",
+        "url": "https://delcode.delaware.gov/title21/c027/sc01/",
+        "format": "Web",
+        "publisherType": "Government"
+      }
+    },
+    {
+      "code": "DC",
+      "name": "District of Columbia",
+      "pathways": [
+        {
+          "id": "dc_learner_to_provisional",
+          "label": "Learner to provisional",
+          "totalHours": 40,
+          "nightHours": null,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "stage",
+          "note": "Use only learner-stage practice. The next phase has a separate night log.",
+          "links": [
+            {
+              "title": "DC DMV learner practice certification · 40 hours",
+              "url": "https://dmv.dc.gov/sites/default/files/dc/sites/dmv/publication/attachments/form_40_hours.pdf#page=1",
+              "format": "PDF",
+              "publisherType": "Government"
+            },
+            {
+              "title": "DC DMV provisional night certification · 10 hours",
+              "url": "https://dmv.dc.gov/sites/default/files/dc/sites/dmv/publication/attachments/form_10_hours.pdf#page=1",
+              "format": "PDF",
+              "publisherType": "Government"
+            }
+          ]
+        },
+        {
+          "id": "dc_provisional_to_full_with_conditions",
+          "label": "Provisional to full with conditions",
+          "totalHours": 10,
+          "nightHours": 10,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "stage",
+          "note": "Count only qualifying night driving during the provisional stage.",
+          "links": [
+            {
+              "title": "DC DMV provisional night certification · 10 hours",
+              "url": "https://dmv.dc.gov/sites/default/files/dc/sites/dmv/publication/attachments/form_10_hours.pdf#page=1",
+              "format": "PDF",
+              "publisherType": "Government"
+            },
+            {
+              "title": "DC DMV learner practice certification · 40 hours",
+              "url": "https://dmv.dc.gov/sites/default/files/dc/sites/dmv/publication/attachments/form_40_hours.pdf#page=1",
+              "format": "PDF",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ],
+      "also": {
+        "title": "DC DMV forms directory",
+        "url": "https://dmv.dc.gov/page/dmv-forms",
+        "format": "Web",
+        "publisherType": "Government"
+      }
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "pathways": [
+        {
+          "id": "fl_teen_learner",
+          "label": "Teen learner",
+          "totalHours": 50,
+          "nightHours": 10,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Use the state learner log for certification.",
+          "links": [
+            {
+              "title": "Florida learner’s license driving log",
+              "url": "https://www.flhsmv.gov/pdf/teen/drivinglog.pdf#page=1",
+              "format": "PDF",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "pathways": [
+        {
+          "id": "ga_class_d_teen_practice",
+          "label": "Class D teen practice",
+          "totalHours": 40,
+          "nightHours": 6,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Check the applicable Joshua’s Law education pathway.",
+          "links": [
+            {
+              "title": "Georgia DDS Joshua’s Law requirements",
+              "url": "https://dds.georgia.gov/joshuas-law-requirements",
+              "format": "Web",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "HI",
+      "name": "Hawaii",
+      "pathways": [
+        {
+          "id": "hi_teen_driver_education",
+          "label": "Teen driver education",
+          "totalHours": 50,
+          "nightHours": 10,
+          "dayHours": 40,
+          "inclementHours": null,
+          "mode": "review",
+          "note": "State report supports 50 hours. Public school guidance gives the day and night split. Confirm that split with the program. The school’s split is program guidance. A statewide split has not been verified.",
+          "links": [
+            {
+              "title": "Hawaii State Auditor report 25-06 · 50 hours",
+              "url": "https://files.hawaii.gov/auditor/Reports/2025/25-06.pdf#page=15",
+              "format": "PDF",
+              "publisherType": "Government"
+            },
+            {
+              "title": "Molokai High School · program guidance on day and night practice",
+              "url": "https://sites.google.com/k12.hi.us/molokai-high-school-driver-ed/home",
+              "format": "Web",
+              "publisherType": "Public school"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ID",
+      "name": "Idaho",
+      "pathways": [
+        {
+          "id": "id_supervised_instruction_permit",
+          "label": "Supervised instruction permit",
+          "totalHours": 50,
+          "nightHours": 10,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Count the supervised permit period. Night means hours of darkness.",
+          "links": [
+            {
+              "title": "Idaho supervised instruction permit guide",
+              "url": "https://www.sde.idaho.gov/wp-content/uploads/2025/08/Parent-Student-On-Road-Driver-Training-Guide-FAQ.pdf#page=3",
+              "format": "PDF",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ],
+      "also": {
+        "title": "Idaho driver manual",
+        "url": "https://itd.idaho.gov/wp-content/uploads/2026/04/driver_manual.pdf#page=19",
+        "format": "PDF",
+        "publisherType": "Government"
+      }
+    },
+    {
+      "code": "IL",
+      "name": "Illinois",
+      "pathways": [
+        {
+          "id": "il_teen_graduated_license",
+          "label": "Teen graduated license",
+          "totalHours": 50,
+          "nightHours": 10,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Parent or guardian certification.",
+          "links": [
+            {
+              "title": "Illinois Vehicle Code § 6-107",
+              "url": "https://www.ilga.gov/documents/legislation/ilcs/documents/062500050K6-107.htm",
+              "format": "Web",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "pathways": [
+        {
+          "id": "in_probationary_license",
+          "label": "Probationary license",
+          "totalHours": 50,
+          "nightHours": 10,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Use the supervised driving log.",
+          "links": [
+            {
+              "title": "Indiana BMV permit and probationary license guide",
+              "url": "https://www.in.gov/dA/417ed6e2b9/quick-reference-learner-probationary-info.pdf?language_id=1#page=1",
+              "format": "PDF",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "IA",
+      "name": "Iowa",
+      "pathways": [
+        {
+          "id": "ia_instruction_permit_to_intermediate",
+          "label": "Instruction permit to intermediate",
+          "totalHours": 20,
+          "nightHours": 2,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "stage",
+          "note": "Count street or highway practice during the instruction permit stage.",
+          "links": [
+            {
+              "title": "Iowa Code § 321.180B · 2025 edition",
+              "url": "https://www.legis.iowa.gov/docs/code/2025/321.180B.pdf#page=1",
+              "format": "PDF",
+              "publisherType": "Government"
+            },
+            {
+              "title": "Iowa Code § 321.180B · 2026 edition",
+              "url": "https://www.legis.iowa.gov/docs/code/2026/321.180B.pdf#page=3",
+              "format": "PDF",
+              "publisherType": "Government"
+            }
+          ]
+        },
+        {
+          "id": "ia_intermediate_to_full",
+          "label": "Intermediate to full",
+          "totalHours": 10,
+          "nightHours": 2,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "stage",
+          "note": "Additional practice during the intermediate stage. Count only this phase.",
+          "links": [
+            {
+              "title": "Iowa Code § 321.180B · 2026 edition",
+              "url": "https://www.legis.iowa.gov/docs/code/2026/321.180B.pdf#page=3",
+              "format": "PDF",
+              "publisherType": "Government"
+            },
+            {
+              "title": "Iowa DOT full license requirements",
+              "url": "https://iowadot.gov/drivers-licenses-ids/get-or-renew-drivers-licenses-ids-permits/under-18-permit-license-or-id/full-license",
+              "format": "Web",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "pathways": [
+        {
+          "id": "ks_age_15_initial_restricted_route",
+          "label": "Age 15 initial restricted route",
+          "totalHours": 25,
+          "nightHours": null,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "stage",
+          "note": "Requires the applicable education pathway. The first 25 hours count toward the later 50.",
+          "links": [
+            {
+              "title": "Kansas driving handbook · permit stages",
+              "url": "https://www.ksrevenue.gov/pdf/dlhb.pdf#page=9",
+              "format": "PDF",
+              "publisherType": "Government"
+            },
+            {
+              "title": "Kansas driving handbook · restrictions",
+              "url": "https://ksrevenue.gov/pdf/dlhb.pdf?keyCode=ISPMB0Y0#page=12",
+              "format": "PDF",
+              "publisherType": "Government"
+            }
+          ]
+        },
+        {
+          "id": "ks_lesser_restrictions_route",
+          "label": "Lesser restrictions route",
+          "totalHours": 50,
+          "nightHours": 10,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Cumulative target. Include eligible earlier practice in the 50 hours.",
+          "links": [
+            {
+              "title": "Kansas driving handbook · restrictions",
+              "url": "https://ksrevenue.gov/pdf/dlhb.pdf?keyCode=ISPMB0Y0#page=12",
+              "format": "PDF",
+              "publisherType": "Government"
+            },
+            {
+              "title": "Kansas driving handbook · permit stages",
+              "url": "https://www.ksrevenue.gov/pdf/dlhb.pdf#page=9",
+              "format": "PDF",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ],
+      "also": {
+        "title": "Kansas teen licensing questions",
+        "url": "https://www.ksrevenue.gov/dovteenfaq.html",
+        "format": "Web",
+        "publisherType": "Government"
+      }
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "pathways": [
+        {
+          "id": "ky_minor_permit_practice",
+          "label": "Minor permit practice",
+          "totalHours": 60,
+          "nightHours": 10,
+          "dayHours": 50,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Kentucky law requires at least 60 hours including 10 at night. This goal follows the official practice log, which requires 50 daytime hours and 10 nighttime hours within the total.",
+          "links": [
+            {
+              "title": "Kentucky official practice log · day and night records",
+              "url": "https://drive.ky.gov/Drivers/Documents/Practice-Driving-Log-03-25.pdf",
+              "format": "PDF",
+              "publisherType": "Government"
+            },
+            {
+              "title": "Kentucky Revised Statutes § 186.452",
+              "url": "https://apps.legislature.ky.gov/LAW/STATUTES/statute.aspx?id=55914",
+              "format": "PDF",
+              "publisherType": "Government"
+            },
+            {
+              "title": "Kentucky parent guide",
+              "url": "https://drive.ky.gov/Drivers/Documents/ParentGuide-TeachingYourTeen_2025.pdf#page=3",
+              "format": "PDF",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "LA",
+      "name": "Louisiana",
+      "pathways": [
+        {
+          "id": "la_learner_to_intermediate",
+          "label": "Learner to intermediate",
+          "totalHours": 50,
+          "nightHours": 15,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Supervised learner practice.",
+          "links": [
+            {
+              "title": "Louisiana OMV graduated license program",
+              "url": "https://expresslane.la.gov/omv/media/qa0jml1m/louisiana-graduated-dl-program.pdf#page=2",
+              "format": "PDF",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ME",
+      "name": "Maine",
+      "pathways": [
+        {
+          "id": "me_learner_under_21",
+          "label": "Learner under 21",
+          "totalHours": 70,
+          "nightHours": 10,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Practice before the road test.",
+          "links": [
+            {
+              "title": "Maine BMV age restrictions",
+              "url": "https://www1.maine.gov/sos/bmv/driver-licenses-and-ids/car-license/license-age-restrictions",
+              "format": "Web",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ],
+      "also": {
+        "title": "Maine Revised Statutes § 1304",
+        "url": "https://www.legislature.maine.gov/statutes/29-A/title29-Asec1304.html",
+        "format": "Web",
+        "publisherType": "Government"
+      }
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "pathways": [
+        {
+          "id": "md_learner_under_25",
+          "label": "Learner under 25",
+          "totalHours": 60,
+          "nightHours": 10,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Permit holding periods can vary by age and graduation status. Check the MVA guide for its definition of nighttime practice.",
+          "links": [
+            {
+              "title": "Maryland MVA practice guide · learner hours",
+              "url": "https://mva.maryland.gov/media/152/download?inline=#page=7",
+              "format": "PDF",
+              "publisherType": "Government"
+            },
+            {
+              "title": "Maryland MVA practice guide · log",
+              "url": "https://mva.maryland.gov/media/152/download#page=24",
+              "format": "PDF",
+              "publisherType": "Government"
+            }
+          ]
+        },
+        {
+          "id": "md_learner_age_25_or_older",
+          "label": "Learner age 25 or older",
+          "totalHours": 14,
+          "nightHours": 3,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Use the adult practice log. Check the MVA guide for its definition of nighttime practice.",
+          "links": [
+            {
+              "title": "Maryland MVA practice guide · log",
+              "url": "https://mva.maryland.gov/media/152/download#page=24",
+              "format": "PDF",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "MA",
+      "name": "Massachusetts",
+      "pathways": [
+        {
+          "id": "ma_standard_junior_operator",
+          "label": "Standard junior operator",
+          "totalHours": 40,
+          "nightHours": null,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Additional supervised practice.",
+          "links": [
+            {
+              "title": "Massachusetts General Laws, Chapter 90 § 8",
+              "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIV/Chapter90/Section8",
+              "format": "Web",
+              "publisherType": "Government"
+            }
+          ]
+        },
+        {
+          "id": "ma_approved_skills_development_program",
+          "label": "Approved skills development program",
+          "totalHours": 30,
+          "nightHours": null,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Requires a qualifying skills program in addition to driver education.",
+          "links": [
+            {
+              "title": "Massachusetts General Laws, Chapter 90 § 8",
+              "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIV/Chapter90/Section8",
+              "format": "Web",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "pathways": [
+        {
+          "id": "mi_before_segment_2",
+          "label": "Before Segment 2",
+          "totalHours": 30,
+          "nightHours": 2,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Interim milestone within the 50-hour total.",
+          "links": [
+            {
+              "title": "Michigan supervised driving guide · Segment 2",
+              "url": "https://www.michigan.gov/sos/-/media/Project/Websites/sos/License-and-ID/Drivers-under-18/Supervised-Driving-Guide.pdf?hash=59B0161550DDB5F0AAD457C1BBC01625&rev=dd42b30db1ca45e28b54ba84b43deae8#page=25",
+              "format": "PDF",
+              "publisherType": "Government"
+            }
+          ]
+        },
+        {
+          "id": "mi_level_2_license",
+          "label": "Level 2 license",
+          "totalHours": 50,
+          "nightHours": 10,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Include qualifying pre-Segment 2 time. Check the earlier milestone separately.",
+          "links": [
+            {
+              "title": "Michigan Secretary of State · drivers under 18",
+              "url": "https://www.michigan.gov/sos/license-id/new-drivers-under-18",
+              "format": "Web",
+              "publisherType": "Government"
+            },
+            {
+              "title": "Michigan supervised driving guide · Segment 2",
+              "url": "https://www.michigan.gov/sos/-/media/Project/Websites/sos/License-and-ID/Drivers-under-18/Supervised-Driving-Guide.pdf?hash=59B0161550DDB5F0AAD457C1BBC01625&rev=dd42b30db1ca45e28b54ba84b43deae8#page=25",
+              "format": "PDF",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "pathways": [
+        {
+          "id": "mn_standard_supervised_log",
+          "label": "Standard supervised log",
+          "totalHours": 50,
+          "nightHours": 15,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Use when the qualifying parent class has not been completed.",
+          "links": [
+            {
+              "title": "Minnesota driver’s manual · parent curriculum",
+              "url": "https://www.lrl.mn.gov/docs/2026/other/261376.pdf#page=19",
+              "format": "PDF",
+              "publisherType": "Government"
+            }
+          ]
+        },
+        {
+          "id": "mn_approved_parent_class_completed",
+          "label": "Approved parent class completed",
+          "totalHours": 40,
+          "nightHours": 15,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Requires the approved parent course.",
+          "links": [
+            {
+              "title": "Minnesota driver’s manual · parent curriculum",
+              "url": "https://www.lrl.mn.gov/docs/2026/other/261376.pdf#page=19",
+              "format": "PDF",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ],
+      "also": {
+        "title": "Minnesota Statutes § 171.055",
+        "url": "https://www.revisor.mn.gov/statutes/cite/171.055",
+        "format": "Web",
+        "publisherType": "Government"
+      }
+    },
+    {
+      "code": "MS",
+      "name": "Mississippi",
+      "pathways": [
+        {
+          "id": "ms_under_17_road_test_waiver",
+          "label": "Under 17 road-test waiver",
+          "totalHours": 50,
+          "nightHours": null,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "review",
+          "note": "Confirm waiver eligibility and current affidavit policy before applying this figure.",
+          "links": [
+            {
+              "title": "Mississippi driver’s manual · 2025 edition",
+              "url": "https://www.driverservicebureau.dps.ms.gov/sites/default/files/2025-02/1.15.2025%20Revised%20MDPS%20Driver%27s%20Manual.pdf#page=15",
+              "format": "PDF",
+              "publisherType": "Government"
+            },
+            {
+              "title": "Mississippi driver’s manual · December 2026 edition",
+              "url": "https://www.driverservicebureau.dps.ms.gov/sites/default/files/2026-12/12.8.2026_MDPS%20drivers%20manual_0.pdf#page=16",
+              "format": "PDF",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "MO",
+      "name": "Missouri",
+      "pathways": [
+        {
+          "id": "mo_intermediate_license",
+          "label": "Intermediate license",
+          "totalHours": 40,
+          "nightHours": 10,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Supervised behind-the-wheel instruction.",
+          "links": [
+            {
+              "title": "Missouri Department of Revenue · supervision",
+              "url": "https://dor.mo.gov/driver-license/issuance/graduated-driver-license/parent-guardian-role.html",
+              "format": "Web",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "MT",
+      "name": "Montana",
+      "pathways": [
+        {
+          "id": "mt_graduated_license_supervised_phase",
+          "label": "Graduated license supervised phase",
+          "totalHours": 50,
+          "nightHours": 10,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Check permit period and certification conditions.",
+          "links": [
+            {
+              "title": "Montana driver manual",
+              "url": "https://opi.mt.gov/Portals/182/Page%20Files/Driver%20Education/Curriculum/Resources%20and%20Extras/Montana-Driver-Manual.pdf?ver=2021-06-16-084448-473#page=16",
+              "format": "PDF",
+              "publisherType": "Government"
+            },
+            {
+              "title": "Montana graduated license factsheet and log",
+              "url": "https://opi.mt.gov/Portals/182/Page%20Files/Driver%20Education/TE%20Resources/MT-GDL-Factsheet-Log-2024.pdf?ver=2024-06-28-101931-053#page=1",
+              "format": "PDF",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "NE",
+      "name": "Nebraska",
+      "pathways": [
+        {
+          "id": "ne_provisional_permit_certification_route",
+          "label": "Provisional permit certification route",
+          "totalHours": 50,
+          "nightHours": 10,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Check the approved driver safety course pathway. Night is between sunset and sunrise.",
+          "links": [
+            {
+              "title": "Nebraska supervised driving guide",
+              "url": "https://dmv.nebraska.gov/sites/dmv.nebraska.gov/files/doc/ParentsSupervisedDrivingProgram.pdf#page=22",
+              "format": "PDF",
+              "publisherType": "Government"
+            },
+            {
+              "title": "Nebraska DMV provisional operator’s permit",
+              "url": "https://dmv.nebraska.gov/dl/pop",
+              "format": "Web",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "pathways": [
+        {
+          "id": "nv_standard_teen_practice",
+          "label": "Standard teen practice",
+          "totalHours": 50,
+          "nightHours": 10,
+          "dayHours": 40,
+          "inclementHours": null,
+          "mode": "review",
+          "note": "DMV shows 40 day and 10 night. Confirm the daylight split with DMV.",
+          "links": [
+            {
+              "title": "Nevada DMV · practice hours and limited course access",
+              "url": "https://dmv.nv.gov/driveeduteens.htm",
+              "format": "Web",
+              "publisherType": "Government"
+            },
+            {
+              "title": "Nevada DMV teen driving guide",
+              "url": "https://dmv.nv.gov/pdfforms/qtall.pdf#page=2",
+              "format": "PDF",
+              "publisherType": "Government"
+            }
+          ]
+        },
+        {
+          "id": "nv_limited_course_access_exception",
+          "label": "Limited course access exception",
+          "totalHours": 100,
+          "nightHours": 10,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "review",
+          "note": "Nevada DMV lists 100 hours including 10 at night and shows a 90 daytime / 10 nighttime breakdown. Confirm that the limited course access exception applies before using it.",
+          "links": [
+            {
+              "title": "Nevada DMV · practice hours and limited course access",
+              "url": "https://dmv.nv.gov/driveeduteens.htm",
+              "format": "Web",
+              "publisherType": "Government"
+            },
+            {
+              "title": "Nevada DMV teen driving guide",
+              "url": "https://dmv.nv.gov/pdfforms/qtall.pdf#page=2",
+              "format": "PDF",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "NH",
+      "name": "New Hampshire",
+      "pathways": [
+        {
+          "id": "nh_under_18_additional_practice",
+          "label": "Under 18 additional practice",
+          "totalHours": 40,
+          "nightHours": 10,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Additional supervised time outside formal training.",
+          "links": [
+            {
+              "title": "New Hampshire Saf-C 1000 · supervised practice",
+              "url": "https://www.gc.nh.gov/rules/state_agencies/saf-c1000.html",
+              "format": "Web",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "pathways": [
+        {
+          "id": "nj_qualifying_permit_under_21",
+          "label": "Qualifying permit under 21",
+          "totalHours": 50,
+          "nightHours": 10,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Check the February 2025 permit transition and age at permit issuance.",
+          "links": [
+            {
+              "title": "New Jersey MVC graduated license guide",
+              "url": "https://www.nj.gov/mvc/pdf/license/STKResourceGuide.pdf#page=12",
+              "format": "PDF",
+              "publisherType": "Government"
+            },
+            {
+              "title": "New Jersey MVC guide · 2025 update",
+              "url": "https://www.nj.gov/mvc/pdf/license/STKResourceGuide2025.pdf#page=5",
+              "format": "PDF",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ],
+      "also": {
+        "title": "MVC · February 2025 permit transition",
+        "url": "https://nj.gov/mvc/press/archives/2025/01312025.htm",
+        "format": "Web",
+        "publisherType": "Government"
+      }
+    },
+    {
+      "code": "NM",
+      "name": "New Mexico",
+      "pathways": [
+        {
+          "id": "nm_provisional_license",
+          "label": "Provisional license",
+          "totalHours": 50,
+          "nightHours": 10,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Document practice in the graduated license log.",
+          "links": [
+            {
+              "title": "New Mexico MVD learner and provisional licenses",
+              "url": "https://www.mvd.newmexico.gov/nm-drivers-licenses-ids/drivers-license/apply-for-a-learners-permit/",
+              "format": "Web",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "NY",
+      "name": "New York",
+      "pathways": [
+        {
+          "id": "ny_junior_learner_permit",
+          "label": "Junior learner permit",
+          "totalHours": 50,
+          "nightHours": 15,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Count after-sunset hours. Check the current MV-262 certificate.",
+          "links": [
+            {
+              "title": "New York DMV supervised driving certificate MV-262",
+              "url": "https://dmv.ny.gov/forms/mv262.pdf#page=1",
+              "format": "PDF",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "pathways": [
+        {
+          "id": "nc_level_1_to_level_2",
+          "label": "Level 1 to Level 2",
+          "totalHours": 60,
+          "nightHours": 10,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "weekly",
+          "note": "At most 10 hours per week count. Apply stage and weekly credit rules separately. Midnight Drive estimates each week from Monday through Sunday. The form does not define a start day. The current statute supersedes the guide’s older Level 3 log instructions.",
+          "links": [
+            {
+              "title": "NCDMV supervised driving guide · learner stage",
+              "url": "https://www.ncdot.gov/dmv/license-id/driver-licenses/new-drivers/Documents/supervised-driving.pdf#page=23",
+              "format": "PDF",
+              "publisherType": "Government"
+            },
+            {
+              "title": "NCDMV supervised driving guide · practice log",
+              "url": "https://www.ncdot.gov/dmv/license-id/driver-licenses/new-drivers/Documents/supervised-driving.pdf#page=22",
+              "format": "PDF",
+              "publisherType": "Government"
+            },
+            {
+              "title": "NCDMV form DL-4A · weekly credit",
+              "url": "https://www.ncdot.gov/dmv/downloads/Documents/DL-4A.pdf",
+              "format": "PDF",
+              "publisherType": "Government"
+            }
+          ],
+          "creditLimit": {
+            "period": "week",
+            "maxMinutes": 600,
+            "weekStartsOn": "MONDAY",
+            "estimate": true
+          }
+        },
+        {
+          "id": "nc_level_2_to_level_3",
+          "label": "Level 2 to Level 3",
+          "totalHours": null,
+          "nightHours": null,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "stage",
+          "note": "The former additional 12-hour/6-night-hour driving log was repealed effective September 30, 2025 (S.L. 2025-91, section 2). No current additional driving-hour target is specified here. Holding periods, violation history and other Level 3 conditions still require review. This does not establish eligibility.",
+          "links": [
+            {
+              "title": "North Carolina General Statutes § 20-11 · current law",
+              "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_20/GS_20-11.html",
+              "format": "Web",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ND",
+      "name": "North Dakota",
+      "pathways": [
+        {
+          "id": "nd_permit_holder_under_16",
+          "label": "Permit holder under 16",
+          "totalHours": 50,
+          "nightHours": null,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "conditions",
+          "note": "Night and varied driving conditions are required. Check the full list with the state.",
+          "links": [
+            {
+              "title": "North Dakota noncommercial driver manual",
+              "url": "https://www.dot.nd.gov/sites/www/files/documents/Drivers%20-%20documents/noncommercial-manual.pdf#page=49",
+              "format": "PDF",
+              "publisherType": "Government"
+            },
+            {
+              "title": "North Dakota Vision Zero · young drivers",
+              "url": "https://www.visionzero.nd.gov/reaching-zero/road-users/young-drivers",
+              "format": "Web",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "pathways": [
+        {
+          "id": "oh_teen_probationary_license",
+          "label": "Teen probationary license",
+          "totalHours": 50,
+          "nightHours": 10,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Check affidavit and driver training requirements.",
+          "links": [
+            {
+              "title": "Ohio Revised Code § 4507.21",
+              "url": "https://codes.ohio.gov/ohio-revised-code/section-4507.21",
+              "format": "Web",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "OK",
+      "name": "Oklahoma",
+      "pathways": [
+        {
+          "id": "ok_learner_to_intermediate",
+          "label": "Learner to intermediate",
+          "totalHours": 50,
+          "nightHours": 10,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Use an eligible supervising driver.",
+          "links": [
+            {
+              "title": "Oklahoma graduated licensing brochure",
+              "url": "https://oklahoma.gov/content/dam/ok/en/health/health2/aem-documents/prevention-and-preparedness/injury-prevention/motor-vehicle-safety/teen-driver-safety/GDL-BiFold_111522_E.pdf#page=2",
+              "format": "PDF",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ],
+      "also": {
+        "title": "Service Oklahoma learner permit",
+        "url": "https://oklahoma.gov/service/all-pages/learner-permit.html",
+        "format": "Web",
+        "publisherType": "Government"
+      }
+    },
+    {
+      "code": "OR",
+      "name": "Oregon",
+      "pathways": [
+        {
+          "id": "or_standard_teen_route",
+          "label": "Standard teen route",
+          "totalHours": 100,
+          "nightHours": null,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Use without the approved driver education credit.",
+          "links": [
+            {
+              "title": "Oregon DMV teen license requirements",
+              "url": "https://www.oregon.gov/ODOT/DMV/TEEN/pages/license.aspx",
+              "format": "Web",
+              "publisherType": "Government"
+            }
+          ]
+        },
+        {
+          "id": "or_approved_driver_education_passed",
+          "label": "Approved driver education passed",
+          "totalHours": 50,
+          "nightHours": null,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Select only after passing an approved course.",
+          "links": [
+            {
+              "title": "Oregon DMV teen license requirements",
+              "url": "https://www.oregon.gov/ODOT/DMV/TEEN/pages/license.aspx",
+              "format": "Web",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "pathways": [
+        {
+          "id": "pa_junior_passenger_vehicle_license",
+          "label": "Junior passenger vehicle license",
+          "totalHours": 65,
+          "nightHours": 10,
+          "dayHours": null,
+          "inclementHours": 5,
+          "mode": "conditions",
+          "note": "Includes five hours in inclement weather. Weather tags alone cannot establish minutes.",
+          "links": [
+            {
+              "title": "PennDOT parent certification DL-180C",
+              "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/penndot/documents/public/dvspubsforms/bdl/bdl-form/dl-180c.pdf#page=1",
+              "format": "PDF",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ],
+      "also": {
+        "title": "Pennsylvania driver licensing steps",
+        "url": "https://www.pa.gov/services/dmv/get-a-driver-license",
+        "format": "Web",
+        "publisherType": "Government"
+      }
+    },
+    {
+      "code": "RI",
+      "name": "Rhode Island",
+      "pathways": [
+        {
+          "id": "ri_under_18_supervised_practice",
+          "label": "Under 18 supervised practice",
+          "totalHours": 50,
+          "nightHours": 10,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Confirm eligible supervisors and documentation.",
+          "links": [
+            {
+              "title": "Rhode Island DMV supervised driving guide",
+              "url": "https://dmv.ri.gov/sites/g/files/xkgbur556/files/documents/guides/SupervisedDrivingProgram.pdf#page=28",
+              "format": "PDF",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ],
+      "also": {
+        "title": "Rhode Island law § 31-10-6",
+        "url": "https://webserver.rilegislature.gov/statutes/TITLE31/31-10/31-10-6.htm",
+        "format": "Web",
+        "publisherType": "Government"
+      }
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "pathways": [
+        {
+          "id": "sc_conditional_or_special_restricted_license",
+          "label": "Conditional or special restricted license",
+          "totalHours": 40,
+          "nightHours": 10,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Count darkness for the 10-hour component.",
+          "links": [
+            {
+              "title": "South Carolina DMV teenage drivers",
+              "url": "https://www.dmv.sc.gov/driver-services/drivers-license/teenage-drivers",
+              "format": "Web",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "SD",
+      "name": "South Dakota",
+      "pathways": [
+        {
+          "id": "sd_instruction_permit",
+          "label": "Instruction permit",
+          "totalHours": 50,
+          "nightHours": 10,
+          "dayHours": null,
+          "inclementHours": 10,
+          "mode": "conditions",
+          "note": "Includes 10 hours in inclement weather and 10 after dark. Record actual qualifying minutes.",
+          "links": [
+            {
+              "title": "South Dakota supervised driving affidavit",
+              "url": "https://www.sd.gov/sys_attachment.do?sys_id=da62dd3647806e10237fbd51026d43c6#page=1",
+              "format": "PDF",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "TN",
+      "name": "Tennessee",
+      "pathways": [
+        {
+          "id": "tn_intermediate_restricted_license",
+          "label": "Intermediate restricted license",
+          "totalHours": 50,
+          "nightHours": 10,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Check certification instructions.",
+          "links": [
+            {
+              "title": "Tennessee driver license manual",
+              "url": "https://www.tn.gov/content/dam/tn/safety/documents/DL_Manual.pdf#page=34",
+              "format": "PDF",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ],
+      "also": {
+        "title": "Tennessee certification SF-1256",
+        "url": "https://www.tn.gov/content/dam/tn/safety/documents/gdl50hrcertificate.pdf",
+        "format": "PDF",
+        "publisherType": "Government"
+      }
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "pathways": [
+        {
+          "id": "tx_teen_additional_driving_practice",
+          "label": "Teen additional driving practice",
+          "totalHours": 30,
+          "nightHours": 10,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "daily",
+          "note": "Credit at most one hour per day toward the 30-hour practice log.",
+          "links": [
+            {
+              "title": "Texas DPS provisional license requirements",
+              "url": "https://www.dps.texas.gov/section/driver-license/texas-provisional-license-teen",
+              "format": "Web",
+              "publisherType": "Government"
+            },
+            {
+              "title": "Texas TDLR guided practice log",
+              "url": "https://www.tdlr.texas.gov/driver/files/texas%2030-hour%20behind-the-wheel%20guide.pdf#page=30",
+              "format": "PDF",
+              "publisherType": "Government"
+            },
+            {
+              "title": "Texas TDLR guide · daily credit",
+              "url": "https://www.tdlr.texas.gov/driver/files/texas%2030-hour%20behind-the-wheel%20guide.pdf",
+              "format": "PDF",
+              "publisherType": "Government"
+            }
+          ],
+          "creditLimit": {
+            "period": "day",
+            "maxMinutes": 60,
+            "estimate": false
+          }
+        }
+      ]
+    },
+    {
+      "code": "UT",
+      "name": "Utah",
+      "pathways": [
+        {
+          "id": "ut_under_18_practice",
+          "label": "Under 18 practice",
+          "totalHours": 40,
+          "nightHours": 10,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Count night hours after sunset. Check applicable course credit.",
+          "links": [
+            {
+              "title": "Utah Driver License Division · ages 15–18",
+              "url": "https://dld.utah.gov/driver-ed-15-18/",
+              "format": "Web",
+              "publisherType": "Government"
+            },
+            {
+              "title": "Utah SB 22 · 2026 enrolled bill",
+              "url": "https://le.utah.gov/Session/2026/bills/enrolled/SB0022.pdf#page=5",
+              "format": "PDF",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "VT",
+      "name": "Vermont",
+      "pathways": [
+        {
+          "id": "vt_junior_license",
+          "label": "Junior license",
+          "totalHours": 40,
+          "nightHours": 10,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Additional practice beyond formal training.",
+          "links": [
+            {
+              "title": "Vermont DMV graduated license laws",
+              "url": "https://dmv.vermont.gov/licenses/types-of-licenses-ids/junior-drivers-license/graduated-license-laws",
+              "format": "Web",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ],
+      "also": {
+        "title": "Vermont Statutes, Title 23 § 607",
+        "url": "https://legislature.vermont.gov/statutes/section/23/009/00607",
+        "format": "Web",
+        "publisherType": "Government"
+      }
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "pathways": [
+        {
+          "id": "va_under_18",
+          "label": "Under 18",
+          "totalHours": 45,
+          "nightHours": 15,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Count after-sunset minutes within the total.",
+          "links": [
+            {
+              "title": "Virginia Code § 46.2-335",
+              "url": "https://law.lis.virginia.gov/vacode/title46.2/chapter3/section46.2-335/",
+              "format": "Web",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "WA",
+      "name": "Washington",
+      "pathways": [
+        {
+          "id": "wa_ages_16_and_17",
+          "label": "Ages 16 and 17",
+          "totalHours": 50,
+          "nightHours": 10,
+          "dayHours": 40,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Require at least 40 daylight and 10 night hours independently.",
+          "links": [
+            {
+              "title": "Washington DOL · ages 16–17",
+              "url": "https://dol.wa.gov/driver-licenses-and-permits/get-your-first-license-or-permit/driver-license-application-ages-16-17",
+              "format": "Web",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "WV",
+      "name": "West Virginia",
+      "pathways": [
+        {
+          "id": "wv_level_2_supervised_log_route",
+          "label": "Level 2 supervised log route",
+          "totalHours": 50,
+          "nightHours": 10,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Check whether a qualifying state-approved driver education course replaces the log.",
+          "links": [
+            {
+              "title": "West Virginia DMV licensing handbook",
+              "url": "https://webapps.transportation.wv.gov/TWS/WVDOTDocumentStorageMigration/PDF/Transportation/DMV/DMVFormSearch/Drivers_Licensing_Handbook_web.pdf#page=20",
+              "format": "PDF",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ],
+      "also": {
+        "title": "West Virginia Code § 17B-2-3a",
+        "url": "https://code.wvlegislature.gov/17B-2-3A/",
+        "format": "Web",
+        "publisherType": "Government"
+      }
+    },
+    {
+      "code": "WI",
+      "name": "Wisconsin",
+      "pathways": [
+        {
+          "id": "wi_teen_probationary_license",
+          "label": "Teen probationary license",
+          "totalHours": 50,
+          "nightHours": 10,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Use eligible supervised practice.",
+          "links": [
+            {
+              "title": "Wisconsin DOT teen driver safety",
+              "url": "https://wisconsindot.gov/pages/dmv/teen-driver/teen-sfty/index.aspx",
+              "format": "Web",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "WY",
+      "name": "Wyoming",
+      "pathways": [
+        {
+          "id": "wy_intermediate_permit",
+          "label": "Intermediate permit",
+          "totalHours": 50,
+          "nightHours": 10,
+          "dayHours": null,
+          "inclementHours": null,
+          "mode": "target",
+          "note": "Log actual behind-the-wheel practice.",
+          "links": [
+            {
+              "title": "Wyoming DOT learner permits",
+              "url": "https://www.dot.state.wy.us/home/driver_license_records/driver-license/learner-permits.html",
+              "format": "Web",
+              "publisherType": "Government"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

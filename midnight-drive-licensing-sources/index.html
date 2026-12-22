@@ -1,0 +1,574 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Find the supervised driving sources used by Midnight Drive for all 50 states and Washington, DC. Compare practice pathways and check agency forms.">
+<title>Licensing sources · Midnight Drive · Bereluma Digital</title>
+<style>
+:root{color-scheme:dark;--ink:#090f1b;--paper:#101b2e;--line:#314962;--mint:#72efd9;--muted:#c1cede;--white:#f4f8ff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--white);font:1.05rem/1.58 system-ui,sans-serif;overflow-wrap:anywhere}
+main,body>header,footer{width:min(72rem,92%);margin-inline:auto}
+body>header{display:flex;align-items:center;gap:.6rem;padding:1.65rem 0;border-bottom:1px solid var(--line);font-size:1.3rem;font-weight:750}
+svg{width:3rem;fill:var(--mint);flex:none}
+.brand,small,dt,h2+ a,footer{color:var(--muted)}
+.brand b,strong,a,dd{color:var(--mint)}
+.brand{color:var(--white)}
+a{text-underline-offset:.2em;text-decoration-thickness:.08em}
+a:focus-visible,button:focus-visible,input:focus-visible,section:focus-visible{outline:3px solid white;outline-offset:4px}
+h1,h2,h3,p,ul{margin:0}
+h1,h2,h3{line-height:1.18;text-wrap:balance}
+h1{font-size:clamp(2.1rem,6vw,4rem);letter-spacing:-.042em;margin:.65rem 0 1.15rem}
+h2{font-size:1.55rem;letter-spacing:-.02em}
+h3{font-size:1.17rem}
+.intro{padding:2rem 0 1.3rem;max-width:52rem}
+.intro small{font-weight:650}
+.intro p+p{color:var(--muted);margin-top:.7rem}
+#browse{padding:1.25rem 0;scroll-margin-top:.8rem}
+#browse p{color:var(--muted);font-size:.98rem;margin-top:.6rem}
+#search{margin-block:1rem}
+label{display:block;font-size:.96rem;margin-bottom:.4rem;font-weight:700}
+input,button{font:inherit;border:1px solid var(--line);border-radius:.6rem;min-height:3rem;padding:.6rem .85rem}
+input{width:min(100%,25rem);background:var(--paper);color:white}
+button{cursor:pointer;background:var(--mint);color:var(--ink);font-weight:650}
+#filters{display:flex;gap:.6rem;flex-wrap:wrap}
+nav{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,3.4rem),1fr));gap:.4rem;margin:1rem 0}
+nav a{display:grid;place-items:center;background:var(--paper);border:1px solid var(--line);border-radius:.45rem;min-height:2.85rem;font-size:.94rem;font-weight:650;text-decoration:none}
+nav a:hover{border-color:var(--mint)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,30rem),1fr));align-items:start;gap:1rem}
+.state{background:var(--paper);border:1px solid var(--line);border-radius:1rem;overflow:hidden;scroll-margin-top:1rem}
+.state:target{border-color:var(--mint)}
+.state header{display:flex;gap:.75rem;align-items:center;padding:1.1rem;flex-wrap:wrap}
+.state header span{color:var(--mint);background:#153839;border-radius:.5rem;font-size:.85rem;padding:.4rem .55rem;font-weight:700}
+.state header a{margin-left:auto;font-size:.9rem;padding:.5rem}
+article,.extra{border-top:1px solid var(--line);padding:1.2rem}
+article p{font-size:1rem;color:var(--muted);margin-top:.7rem}
+dl{display:flex;gap:1.6rem;flex-wrap:wrap;margin:.85rem 0}
+dt,article strong{font-size:.9rem}
+dd{font-weight:700;font-size:1.35rem;margin:0;font-variant-numeric:tabular-nums}
+ul{list-style:none;padding:0;margin-top:.9rem}
+.source{display:block;padding-block:.5rem;min-height:2.75rem;font-weight:600}
+.source span{display:block;color:var(--muted);font-size:.85rem;font-weight:400}
+footer{margin-block:2.5rem;padding:1.5rem 0;border-top:1px solid var(--line)}
+[hidden]{display:none!important}
+@media print{*{background:white!important;color:black!important}#browse,header a,svg{display:none}.grid,.state[hidden]{display:block!important}.state{border:none;overflow:visible}article{break-inside:avoid}.source::after{content:attr(href);display:block;font-size:9pt}.source span{display:none}}
+</style>
+</head>
+<body>
+<header><svg viewBox="155 215 400 260" aria-hidden="true" focusable="false">
+        <path d="M367,225 C411,229 436,241 436,256 C436,273 403,281 361,292 C286,311 221,333 201,374 C184,406 202,434 239,466 L197,466 C168,434 153,406 177,370 C206,327 286,305 357,287 C399,277 428,269 428,254 C428,242 402,231 367,225 Z"/>
+        <path d="M367,225 C425,227 482,240 492,260 C506,287 458,302 418,319 C382,334 365,347 381,365 C402,389 491,416 547,467 L505,467 C463,423 401,406 369,379 C340,354 352,335 382,319 C416,301 466,291 476,275 C492,251 434,230 367,225 Z"/>
+        <path d="M313,418 L337,418 L386,463 L352,464 Z"/>
+        <path d="M284,359 L300,359 C299,371 304,382 312,391 L291,391 C284,381 281,370 284,359 Z"/>
+        <path d="M292,342 C299,333 310,326 319,322 L333,323 C321,330 313,336 307,342 Z"/>
+        <path d="M348,309 L381,299 L391,301 L357,312 Z"/>
+        <path d="M403,291 L418,286 L427,287 L410,294 Z"/>
+        <path d="M437,276 C446,272 450,268 450,264 L456,265 C453,272 449,276 442,279 Z"/>
+        <path d="M449,259 C450,254 445,249 435,246 L440,246 C450,250 455,254 455,260 Z"/>
+    </svg><span class="brand">Midnight <b>Drive</b></span></header>
+<main>
+<div class="intro"><small>Bereluma Digital · Reviewed December 22, 2026</small>
+<h1>Licensing sources</h1>
+<p>Midnight Drive is independently developed by Bereluma Digital. It is not affiliated with any DMV or government agency and does not represent one.</p>
+<p>Selected supervised driving pathways for passenger vehicles. Verify current rules, eligible supervisors and required forms with the licensing agency. A missing target does not mean zero hours. A completed goal does not establish license eligibility.</p></div>
+<section id="browse" aria-labelledby="browse-title" tabindex="-1">
+<h2 id="browse-title">Find your state or DC</h2>
+<p>50 states and Washington, DC · 62 practice pathways</p>
+<div id="search" hidden><label for="query">State name or abbreviation</label><div id="filters"><input type="search" id="query" placeholder="Try Kentucky or KY" autocomplete="off"><button type="button" id="clear">Show all</button></div><p id="matches" role="status"></p></div>
+<nav aria-label="Jump to a jurisdiction"><a href="#AL" aria-label="AL · Alabama" title="Alabama">AL</a><a href="#AK" aria-label="AK · Alaska" title="Alaska">AK</a><a href="#AZ" aria-label="AZ · Arizona" title="Arizona">AZ</a><a href="#AR" aria-label="AR · Arkansas" title="Arkansas">AR</a><a href="#CA" aria-label="CA · California" title="California">CA</a><a href="#CO" aria-label="CO · Colorado" title="Colorado">CO</a><a href="#CT" aria-label="CT · Connecticut" title="Connecticut">CT</a><a href="#DE" aria-label="DE · Delaware" title="Delaware">DE</a><a href="#DC" aria-label="DC · District of Columbia" title="District of Columbia">DC</a><a href="#FL" aria-label="FL · Florida" title="Florida">FL</a><a href="#GA" aria-label="GA · Georgia" title="Georgia">GA</a><a href="#HI" aria-label="HI · Hawaii" title="Hawaii">HI</a><a href="#ID" aria-label="ID · Idaho" title="Idaho">ID</a><a href="#IL" aria-label="IL · Illinois" title="Illinois">IL</a><a href="#IN" aria-label="IN · Indiana" title="Indiana">IN</a><a href="#IA" aria-label="IA · Iowa" title="Iowa">IA</a><a href="#KS" aria-label="KS · Kansas" title="Kansas">KS</a><a href="#KY" aria-label="KY · Kentucky" title="Kentucky">KY</a><a href="#LA" aria-label="LA · Louisiana" title="Louisiana">LA</a><a href="#ME" aria-label="ME · Maine" title="Maine">ME</a><a href="#MD" aria-label="MD · Maryland" title="Maryland">MD</a><a href="#MA" aria-label="MA · Massachusetts" title="Massachusetts">MA</a><a href="#MI" aria-label="MI · Michigan" title="Michigan">MI</a><a href="#MN" aria-label="MN · Minnesota" title="Minnesota">MN</a><a href="#MS" aria-label="MS · Mississippi" title="Mississippi">MS</a><a href="#MO" aria-label="MO · Missouri" title="Missouri">MO</a><a href="#MT" aria-label="MT · Montana" title="Montana">MT</a><a href="#NE" aria-label="NE · Nebraska" title="Nebraska">NE</a><a href="#NV" aria-label="NV · Nevada" title="Nevada">NV</a><a href="#NH" aria-label="NH · New Hampshire" title="New Hampshire">NH</a><a href="#NJ" aria-label="NJ · New Jersey" title="New Jersey">NJ</a><a href="#NM" aria-label="NM · New Mexico" title="New Mexico">NM</a><a href="#NY" aria-label="NY · New York" title="New York">NY</a><a href="#NC" aria-label="NC · North Carolina" title="North Carolina">NC</a><a href="#ND" aria-label="ND · North Dakota" title="North Dakota">ND</a><a href="#OH" aria-label="OH · Ohio" title="Ohio">OH</a><a href="#OK" aria-label="OK · Oklahoma" title="Oklahoma">OK</a><a href="#OR" aria-label="OR · Oregon" title="Oregon">OR</a><a href="#PA" aria-label="PA · Pennsylvania" title="Pennsylvania">PA</a><a href="#RI" aria-label="RI · Rhode Island" title="Rhode Island">RI</a><a href="#SC" aria-label="SC · South Carolina" title="South Carolina">SC</a><a href="#SD" aria-label="SD · South Dakota" title="South Dakota">SD</a><a href="#TN" aria-label="TN · Tennessee" title="Tennessee">TN</a><a href="#TX" aria-label="TX · Texas" title="Texas">TX</a><a href="#UT" aria-label="UT · Utah" title="Utah">UT</a><a href="#VT" aria-label="VT · Vermont" title="Vermont">VT</a><a href="#VA" aria-label="VA · Virginia" title="Virginia">VA</a><a href="#WA" aria-label="WA · Washington" title="Washington">WA</a><a href="#WV" aria-label="WV · West Virginia" title="West Virginia">WV</a><a href="#WI" aria-label="WI · Wisconsin" title="Wisconsin">WI</a><a href="#WY" aria-label="WY · Wyoming" title="Wyoming">WY</a></nav>
+<p>Day, night and weather hours count toward the total. Check the pathway before combining hours across permit stages. Some sources open as PDFs. If a page moves, <a href="https://www.usa.gov/state-motor-vehicle-services">find your agency on USA.gov</a>.</p>
+</section>
+<div class="grid"><section class="state" id="AL" aria-labelledby="title-AL" tabindex="-1">
+<header><span>AL</span><h2 id="title-AL">Alabama</h2><a href="#browse" aria-label="Back to the state list from Alabama">↑ All</a></header>
+<article id="al_logged_practice_route"><h3>Logged practice route</h3>
+<dl><div><dt>Total</dt><dd>50 h</dd></div></dl>
+
+<p>Check the state education certificate alternative before selecting the log route.</p>
+<ul><li><a class="source" href="https://www.alea.gov/dps/driver-license/license-and-id-cards/graduated-driver-license">ALEA graduated driver licensing <span>alea.gov</span></a></li></ul></article>
+<div class="extra"><a class="source" href="https://www.alea.gov/sites/default/files/inline-files/DL-31.pdf">ALEA certification form DL-31 <span>PDF · alea.gov</span></a></div></section>
+<section class="state" id="AK" aria-labelledby="title-AK" tabindex="-1">
+<header><span>AK</span><h2 id="title-AK">Alaska</h2><a href="#browse" aria-label="Back to the state list from Alaska">↑ All</a></header>
+<article id="ak_provisional_license"><h3>Provisional license</h3>
+<dl><div><dt>Total</dt><dd>40 h</dd></div></dl>
+
+<p>Ten hours must involve challenging conditions such as darkness or harsh weather.</p>
+<ul><li><a class="source" href="https://dot.alaska.gov/dmio/hwysafety/teens.shtml">Alaska DOT teen driving guidance <span>dot.alaska.gov</span></a></li></ul></article>
+</section>
+<section class="state" id="AZ" aria-labelledby="title-AZ" tabindex="-1">
+<header><span>AZ</span><h2 id="title-AZ">Arizona</h2><a href="#browse" aria-label="Back to the state list from Arizona">↑ All</a></header>
+<article id="az_standard_parent_certification"><h3>Standard parent certification</h3>
+<dl><div><dt>Total</dt><dd>30 h</dd></div><div><dt>Night</dt><dd>10 h</dd></div></dl>
+
+<p>Class G passenger vehicle. Check approved course alternatives.</p>
+<ul><li><a class="source" href="https://www.azleg.gov/ars/28/03174.htm">Arizona Revised Statutes § 28-3174 <span>azleg.gov</span></a></li></ul></article>
+<article id="az_qualifying_traffic_survival_or_defensive_driving_course"><h3>Qualifying traffic survival or defensive driving course</h3>
+<dl><div><dt>Total</dt><dd>20 h</dd></div><div><dt>Night</dt><dd>6 h</dd></div></dl>
+
+<p>Only for the specific qualifying course identified by ADOT.</p>
+<ul><li><a class="source" href="https://www.azleg.gov/ars/28/03174.htm">Arizona Revised Statutes § 28-3174 <span>azleg.gov</span></a></li></ul></article>
+</section>
+<section class="state" id="AR" aria-labelledby="title-AR" tabindex="-1">
+<header><span>AR</span><h2 id="title-AR">Arkansas</h2><a href="#browse" aria-label="Back to the state list from Arkansas">↑ All</a></header>
+<article id="ar_custom_practice_target"><h3>Custom practice target</h3>
+
+
+<p>The guide describes a supervision period. A statewide numeric practice minimum was not established.</p>
+<ul><li><a class="source" href="https://www.dps.arkansas.gov/wp-content/uploads/Arkansas-DL-Manual-English_September2024-09242024.pdf#page=15">Arkansas State Police driver manual · graduated licenses <span>PDF · dps.arkansas.gov</span></a></li></ul></article>
+</section>
+<section class="state" id="CA" aria-labelledby="title-CA" tabindex="-1">
+<header><span>CA</span><h2 id="title-CA">California</h2><a href="#browse" aria-label="Back to the state list from California">↑ All</a></header>
+<article id="ca_minor_permit_practice"><h3>Minor permit practice</h3>
+<dl><div><dt>Total</dt><dd>50 h</dd></div><div><dt>Night</dt><dd>10 h</dd></div></dl>
+
+<p>Log practice with a qualifying adult. Check separate professional training requirements.</p>
+<ul><li><a class="source" href="https://www.dmv.ca.gov/portal/teen-drivers/">California DMV teen driver roadmap <span>dmv.ca.gov</span></a></li></ul></article>
+</section>
+<section class="state" id="CO" aria-labelledby="title-CO" tabindex="-1">
+<header><span>CO</span><h2 id="title-CO">Colorado</h2><a href="#browse" aria-label="Back to the state list from Colorado">↑ All</a></header>
+<article id="co_permit_holder_under_18"><h3>Permit holder under 18</h3>
+<dl><div><dt>Total</dt><dd>50 h</dd></div><div><dt>Night</dt><dd>10 h</dd></div></dl>
+
+<p>Supervised log. Check age-specific training conditions.</p>
+<ul><li><a class="source" href="https://content.leg.colorado.gov/sites/default/files/2025a_1076_signed.pdf#page=6">Colorado HB 25-1076 · supervised driving log <span>PDF · content.leg.colorado.gov</span></a></li></ul></article>
+</section>
+<section class="state" id="CT" aria-labelledby="title-CT" tabindex="-1">
+<header><span>CT</span><h2 id="title-CT">Connecticut</h2><a href="#browse" aria-label="Back to the state list from Connecticut">↑ All</a></header>
+<article id="ct_teen_practice"><h3>Teen practice</h3>
+<dl><div><dt>Total</dt><dd>40 h</dd></div></dl>
+
+<p>Use the behind-the-wheel practice total. Check course credits for the selected training route.</p>
+<ul><li><a class="source" href="https://portal.ct.gov/DMV/licenses-permits-ids/teen-drivers-license/driver-training-for-teens">Connecticut DMV teen training options <span>portal.ct.gov</span></a></li><li><a class="source" href="https://portal.ct.gov/dmv/-/media/DMV/DMV-PDFs/Drivers-Manual-English.pdf#page=32">Connecticut driver’s manual <span>PDF · portal.ct.gov</span></a></li></ul></article>
+</section>
+<section class="state" id="DE" aria-labelledby="title-DE" tabindex="-1">
+<header><span>DE</span><h2 id="title-DE">Delaware</h2><a href="#browse" aria-label="Back to the state list from Delaware">↑ All</a></header>
+<article id="de_level_one_learner"><h3>Level One learner</h3>
+<dl><div><dt>Total</dt><dd>50 h</dd></div><div><dt>Night</dt><dd>10 h</dd></div></dl>
+
+<p>For the supervised phase before independent driving.</p>
+<ul><li><a class="source" href="https://delcode.delaware.gov/title21/Title21.pdf#page=125">Delaware Code, Title 21 · Level One permit <span>PDF · delcode.delaware.gov</span></a></li></ul></article>
+<div class="extra"><a class="source" href="https://delcode.delaware.gov/title21/c027/sc01/">Delaware Code · learner permits <span>delcode.delaware.gov</span></a></div></section>
+<section class="state" id="DC" aria-labelledby="title-DC" tabindex="-1">
+<header><span>DC</span><h2 id="title-DC">District of Columbia</h2><a href="#browse" aria-label="Back to the state list from District of Columbia">↑ All</a></header>
+<article id="dc_learner_to_provisional"><h3>Learner to provisional</h3>
+<dl><div><dt>Total</dt><dd>40 h</dd></div></dl>
+
+<p>Use only learner-stage practice. The next phase has a separate night log.</p>
+<ul><li><a class="source" href="https://dmv.dc.gov/sites/default/files/dc/sites/dmv/publication/attachments/form_40_hours.pdf#page=1">DC DMV learner practice certification · 40 hours <span>PDF · dmv.dc.gov</span></a></li><li><a class="source" href="https://dmv.dc.gov/sites/default/files/dc/sites/dmv/publication/attachments/form_10_hours.pdf#page=1">DC DMV provisional night certification · 10 hours <span>PDF · dmv.dc.gov</span></a></li></ul></article>
+<article id="dc_provisional_to_full_with_conditions"><h3>Provisional to full with conditions</h3>
+<dl><div><dt>Total</dt><dd>10 h</dd></div><div><dt>Night</dt><dd>10 h</dd></div></dl>
+
+<p>Count only qualifying night driving during the provisional stage.</p>
+<ul><li><a class="source" href="https://dmv.dc.gov/sites/default/files/dc/sites/dmv/publication/attachments/form_10_hours.pdf#page=1">DC DMV provisional night certification · 10 hours <span>PDF · dmv.dc.gov</span></a></li><li><a class="source" href="https://dmv.dc.gov/sites/default/files/dc/sites/dmv/publication/attachments/form_40_hours.pdf#page=1">DC DMV learner practice certification · 40 hours <span>PDF · dmv.dc.gov</span></a></li></ul></article>
+<div class="extra"><a class="source" href="https://dmv.dc.gov/page/dmv-forms">DC DMV forms directory <span>dmv.dc.gov</span></a></div></section>
+<section class="state" id="FL" aria-labelledby="title-FL" tabindex="-1">
+<header><span>FL</span><h2 id="title-FL">Florida</h2><a href="#browse" aria-label="Back to the state list from Florida">↑ All</a></header>
+<article id="fl_teen_learner"><h3>Teen learner</h3>
+<dl><div><dt>Total</dt><dd>50 h</dd></div><div><dt>Night</dt><dd>10 h</dd></div></dl>
+
+<p>Use the state learner log for certification.</p>
+<ul><li><a class="source" href="https://www.flhsmv.gov/pdf/teen/drivinglog.pdf#page=1">Florida learner’s license driving log <span>PDF · flhsmv.gov</span></a></li></ul></article>
+</section>
+<section class="state" id="GA" aria-labelledby="title-GA" tabindex="-1">
+<header><span>GA</span><h2 id="title-GA">Georgia</h2><a href="#browse" aria-label="Back to the state list from Georgia">↑ All</a></header>
+<article id="ga_class_d_teen_practice"><h3>Class D teen practice</h3>
+<dl><div><dt>Total</dt><dd>40 h</dd></div><div><dt>Night</dt><dd>6 h</dd></div></dl>
+
+<p>Check the applicable Joshua’s Law education pathway.</p>
+<ul><li><a class="source" href="https://dds.georgia.gov/joshuas-law-requirements">Georgia DDS Joshua’s Law requirements <span>dds.georgia.gov</span></a></li></ul></article>
+</section>
+<section class="state" id="HI" aria-labelledby="title-HI" tabindex="-1">
+<header><span>HI</span><h2 id="title-HI">Hawaii</h2><a href="#browse" aria-label="Back to the state list from Hawaii">↑ All</a></header>
+<article id="hi_teen_driver_education"><h3>Teen driver education</h3>
+<dl><div><dt>Total</dt><dd>50 h</dd></div><div><dt>Daytime</dt><dd>40 h</dd></div><div><dt>Night</dt><dd>10 h</dd></div></dl>
+<strong>Manual review required</strong>
+<p>State report supports 50 hours. Public school guidance gives the day and night split. Confirm that split with the program. The school’s split is program guidance. A statewide split has not been verified.</p>
+<ul><li><a class="source" href="https://files.hawaii.gov/auditor/Reports/2025/25-06.pdf#page=15">Hawaii State Auditor report 25-06 · 50 hours <span>PDF · files.hawaii.gov</span></a></li><li><a class="source" href="https://sites.google.com/k12.hi.us/molokai-high-school-driver-ed/home">Molokai High School · program guidance on day and night practice <span>sites.google.com</span></a></li></ul></article>
+</section>
+<section class="state" id="ID" aria-labelledby="title-ID" tabindex="-1">
+<header><span>ID</span><h2 id="title-ID">Idaho</h2><a href="#browse" aria-label="Back to the state list from Idaho">↑ All</a></header>
+<article id="id_supervised_instruction_permit"><h3>Supervised instruction permit</h3>
+<dl><div><dt>Total</dt><dd>50 h</dd></div><div><dt>Night</dt><dd>10 h</dd></div></dl>
+
+<p>Count the supervised permit period. Night means hours of darkness.</p>
+<ul><li><a class="source" href="https://www.sde.idaho.gov/wp-content/uploads/2025/08/Parent-Student-On-Road-Driver-Training-Guide-FAQ.pdf#page=3">Idaho supervised instruction permit guide <span>PDF · sde.idaho.gov</span></a></li></ul></article>
+<div class="extra"><a class="source" href="https://itd.idaho.gov/wp-content/uploads/2026/04/driver_manual.pdf#page=19">Idaho driver manual <span>PDF · itd.idaho.gov</span></a></div></section>
+<section class="state" id="IL" aria-labelledby="title-IL" tabindex="-1">
+<header><span>IL</span><h2 id="title-IL">Illinois</h2><a href="#browse" aria-label="Back to the state list from Illinois">↑ All</a></header>
+<article id="il_teen_graduated_license"><h3>Teen graduated license</h3>
+<dl><div><dt>Total</dt><dd>50 h</dd></div><div><dt>Night</dt><dd>10 h</dd></div></dl>
+
+<p>Parent or guardian certification.</p>
+<ul><li><a class="source" href="https://www.ilga.gov/documents/legislation/ilcs/documents/062500050K6-107.htm">Illinois Vehicle Code § 6-107 <span>ilga.gov</span></a></li></ul></article>
+</section>
+<section class="state" id="IN" aria-labelledby="title-IN" tabindex="-1">
+<header><span>IN</span><h2 id="title-IN">Indiana</h2><a href="#browse" aria-label="Back to the state list from Indiana">↑ All</a></header>
+<article id="in_probationary_license"><h3>Probationary license</h3>
+<dl><div><dt>Total</dt><dd>50 h</dd></div><div><dt>Night</dt><dd>10 h</dd></div></dl>
+
+<p>Use the supervised driving log.</p>
+<ul><li><a class="source" href="https://www.in.gov/dA/417ed6e2b9/quick-reference-learner-probationary-info.pdf?language_id=1#page=1">Indiana BMV permit and probationary license guide <span>PDF · in.gov</span></a></li></ul></article>
+</section>
+<section class="state" id="IA" aria-labelledby="title-IA" tabindex="-1">
+<header><span>IA</span><h2 id="title-IA">Iowa</h2><a href="#browse" aria-label="Back to the state list from Iowa">↑ All</a></header>
+<article id="ia_instruction_permit_to_intermediate"><h3>Instruction permit to intermediate</h3>
+<dl><div><dt>Total</dt><dd>20 h</dd></div><div><dt>Night</dt><dd>2 h</dd></div></dl>
+
+<p>Count street or highway practice during the instruction permit stage.</p>
+<ul><li><a class="source" href="https://www.legis.iowa.gov/docs/code/2025/321.180B.pdf#page=1">Iowa Code § 321.180B · 2025 edition <span>PDF · legis.iowa.gov</span></a></li><li><a class="source" href="https://www.legis.iowa.gov/docs/code/2026/321.180B.pdf#page=3">Iowa Code § 321.180B · 2026 edition <span>PDF · legis.iowa.gov</span></a></li></ul></article>
+<article id="ia_intermediate_to_full"><h3>Intermediate to full</h3>
+<dl><div><dt>Total</dt><dd>10 h</dd></div><div><dt>Night</dt><dd>2 h</dd></div></dl>
+
+<p>Additional practice during the intermediate stage. Count only this phase.</p>
+<ul><li><a class="source" href="https://www.legis.iowa.gov/docs/code/2026/321.180B.pdf#page=3">Iowa Code § 321.180B · 2026 edition <span>PDF · legis.iowa.gov</span></a></li><li><a class="source" href="https://iowadot.gov/drivers-licenses-ids/get-or-renew-drivers-licenses-ids-permits/under-18-permit-license-or-id/full-license">Iowa DOT full license requirements <span>iowadot.gov</span></a></li></ul></article>
+</section>
+<section class="state" id="KS" aria-labelledby="title-KS" tabindex="-1">
+<header><span>KS</span><h2 id="title-KS">Kansas</h2><a href="#browse" aria-label="Back to the state list from Kansas">↑ All</a></header>
+<article id="ks_age_15_initial_restricted_route"><h3>Age 15 initial restricted route</h3>
+<dl><div><dt>Total</dt><dd>25 h</dd></div></dl>
+
+<p>Requires the applicable education pathway. The first 25 hours count toward the later 50.</p>
+<ul><li><a class="source" href="https://www.ksrevenue.gov/pdf/dlhb.pdf#page=9">Kansas driving handbook · permit stages <span>PDF · ksrevenue.gov</span></a></li><li><a class="source" href="https://ksrevenue.gov/pdf/dlhb.pdf?keyCode=ISPMB0Y0#page=12">Kansas driving handbook · restrictions <span>PDF · ksrevenue.gov</span></a></li></ul></article>
+<article id="ks_lesser_restrictions_route"><h3>Lesser restrictions route</h3>
+<dl><div><dt>Total</dt><dd>50 h</dd></div><div><dt>Night</dt><dd>10 h</dd></div></dl>
+
+<p>Cumulative target. Include eligible earlier practice in the 50 hours.</p>
+<ul><li><a class="source" href="https://ksrevenue.gov/pdf/dlhb.pdf?keyCode=ISPMB0Y0#page=12">Kansas driving handbook · restrictions <span>PDF · ksrevenue.gov</span></a></li><li><a class="source" href="https://www.ksrevenue.gov/pdf/dlhb.pdf#page=9">Kansas driving handbook · permit stages <span>PDF · ksrevenue.gov</span></a></li></ul></article>
+<div class="extra"><a class="source" href="https://www.ksrevenue.gov/dovteenfaq.html">Kansas teen licensing questions <span>ksrevenue.gov</span></a></div></section>
+<section class="state" id="KY" aria-labelledby="title-KY" tabindex="-1">
+<header><span>KY</span><h2 id="title-KY">Kentucky</h2><a href="#browse" aria-label="Back to the state list from Kentucky">↑ All</a></header>
+<article id="ky_minor_permit_practice"><h3>Minor permit practice</h3>
+<dl><div><dt>Total</dt><dd>60 h</dd></div><div><dt>Daytime</dt><dd>50 h</dd></div><div><dt>Night</dt><dd>10 h</dd></div></dl>
+
+<p>Kentucky law requires at least 60 hours including 10 at night. This goal follows the official practice log, which requires 50 daytime hours and 10 nighttime hours within the total.</p>
+<ul><li><a class="source" href="https://drive.ky.gov/Drivers/Documents/Practice-Driving-Log-03-25.pdf">Kentucky official practice log · day and night records <span>PDF · drive.ky.gov</span></a></li><li><a class="source" href="https://apps.legislature.ky.gov/LAW/STATUTES/statute.aspx?id=55914">Kentucky Revised Statutes § 186.452 <span>PDF · apps.legislature.ky.gov</span></a></li><li><a class="source" href="https://drive.ky.gov/Drivers/Documents/ParentGuide-TeachingYourTeen_2025.pdf#page=3">Kentucky parent guide <span>PDF · drive.ky.gov</span></a></li></ul></article>
+</section>
+<section class="state" id="LA" aria-labelledby="title-LA" tabindex="-1">
+<header><span>LA</span><h2 id="title-LA">Louisiana</h2><a href="#browse" aria-label="Back to the state list from Louisiana">↑ All</a></header>
+<article id="la_learner_to_intermediate"><h3>Learner to intermediate</h3>
+<dl><div><dt>Total</dt><dd>50 h</dd></div><div><dt>Night</dt><dd>15 h</dd></div></dl>
+
+<p>Supervised learner practice.</p>
+<ul><li><a class="source" href="https://expresslane.la.gov/omv/media/qa0jml1m/louisiana-graduated-dl-program.pdf#page=2">Louisiana OMV graduated license program <span>PDF · expresslane.la.gov</span></a></li></ul></article>
+</section>
+<section class="state" id="ME" aria-labelledby="title-ME" tabindex="-1">
+<header><span>ME</span><h2 id="title-ME">Maine</h2><a href="#browse" aria-label="Back to the state list from Maine">↑ All</a></header>
+<article id="me_learner_under_21"><h3>Learner under 21</h3>
+<dl><div><dt>Total</dt><dd>70 h</dd></div><div><dt>Night</dt><dd>10 h</dd></div></dl>
+
+<p>Practice before the road test.</p>
+<ul><li><a class="source" href="https://www1.maine.gov/sos/bmv/driver-licenses-and-ids/car-license/license-age-restrictions">Maine BMV age restrictions <span>www1.maine.gov</span></a></li></ul></article>
+<div class="extra"><a class="source" href="https://www.legislature.maine.gov/statutes/29-A/title29-Asec1304.html">Maine Revised Statutes § 1304 <span>legislature.maine.gov</span></a></div></section>
+<section class="state" id="MD" aria-labelledby="title-MD" tabindex="-1">
+<header><span>MD</span><h2 id="title-MD">Maryland</h2><a href="#browse" aria-label="Back to the state list from Maryland">↑ All</a></header>
+<article id="md_learner_under_25"><h3>Learner under 25</h3>
+<dl><div><dt>Total</dt><dd>60 h</dd></div><div><dt>Night</dt><dd>10 h</dd></div></dl>
+
+<p>Permit holding periods can vary by age and graduation status. Check the MVA guide for its definition of nighttime practice.</p>
+<ul><li><a class="source" href="https://mva.maryland.gov/media/152/download?inline=#page=7">Maryland MVA practice guide · learner hours <span>PDF · mva.maryland.gov</span></a></li><li><a class="source" href="https://mva.maryland.gov/media/152/download#page=24">Maryland MVA practice guide · log <span>PDF · mva.maryland.gov</span></a></li></ul></article>
+<article id="md_learner_age_25_or_older"><h3>Learner age 25 or older</h3>
+<dl><div><dt>Total</dt><dd>14 h</dd></div><div><dt>Night</dt><dd>3 h</dd></div></dl>
+
+<p>Use the adult practice log. Check the MVA guide for its definition of nighttime practice.</p>
+<ul><li><a class="source" href="https://mva.maryland.gov/media/152/download#page=24">Maryland MVA practice guide · log <span>PDF · mva.maryland.gov</span></a></li></ul></article>
+</section>
+<section class="state" id="MA" aria-labelledby="title-MA" tabindex="-1">
+<header><span>MA</span><h2 id="title-MA">Massachusetts</h2><a href="#browse" aria-label="Back to the state list from Massachusetts">↑ All</a></header>
+<article id="ma_standard_junior_operator"><h3>Standard junior operator</h3>
+<dl><div><dt>Total</dt><dd>40 h</dd></div></dl>
+
+<p>Additional supervised practice.</p>
+<ul><li><a class="source" href="https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIV/Chapter90/Section8">Massachusetts General Laws, Chapter 90 § 8 <span>malegislature.gov</span></a></li></ul></article>
+<article id="ma_approved_skills_development_program"><h3>Approved skills development program</h3>
+<dl><div><dt>Total</dt><dd>30 h</dd></div></dl>
+
+<p>Requires a qualifying skills program in addition to driver education.</p>
+<ul><li><a class="source" href="https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIV/Chapter90/Section8">Massachusetts General Laws, Chapter 90 § 8 <span>malegislature.gov</span></a></li></ul></article>
+</section>
+<section class="state" id="MI" aria-labelledby="title-MI" tabindex="-1">
+<header><span>MI</span><h2 id="title-MI">Michigan</h2><a href="#browse" aria-label="Back to the state list from Michigan">↑ All</a></header>
+<article id="mi_before_segment_2"><h3>Before Segment 2</h3>
+<dl><div><dt>Total</dt><dd>30 h</dd></div><div><dt>Night</dt><dd>2 h</dd></div></dl>
+
+<p>Interim milestone within the 50-hour total.</p>
+<ul><li><a class="source" href="https://www.michigan.gov/sos/-/media/Project/Websites/sos/License-and-ID/Drivers-under-18/Supervised-Driving-Guide.pdf?hash=59B0161550DDB5F0AAD457C1BBC01625&amp;rev=dd42b30db1ca45e28b54ba84b43deae8#page=25">Michigan supervised driving guide · Segment 2 <span>PDF · michigan.gov</span></a></li></ul></article>
+<article id="mi_level_2_license"><h3>Level 2 license</h3>
+<dl><div><dt>Total</dt><dd>50 h</dd></div><div><dt>Night</dt><dd>10 h</dd></div></dl>
+
+<p>Include qualifying pre-Segment 2 time. Check the earlier milestone separately.</p>
+<ul><li><a class="source" href="https://www.michigan.gov/sos/license-id/new-drivers-under-18">Michigan Secretary of State · drivers under 18 <span>michigan.gov</span></a></li><li><a class="source" href="https://www.michigan.gov/sos/-/media/Project/Websites/sos/License-and-ID/Drivers-under-18/Supervised-Driving-Guide.pdf?hash=59B0161550DDB5F0AAD457C1BBC01625&amp;rev=dd42b30db1ca45e28b54ba84b43deae8#page=25">Michigan supervised driving guide · Segment 2 <span>PDF · michigan.gov</span></a></li></ul></article>
+</section>
+<section class="state" id="MN" aria-labelledby="title-MN" tabindex="-1">
+<header><span>MN</span><h2 id="title-MN">Minnesota</h2><a href="#browse" aria-label="Back to the state list from Minnesota">↑ All</a></header>
+<article id="mn_standard_supervised_log"><h3>Standard supervised log</h3>
+<dl><div><dt>Total</dt><dd>50 h</dd></div><div><dt>Night</dt><dd>15 h</dd></div></dl>
+
+<p>Use when the qualifying parent class has not been completed.</p>
+<ul><li><a class="source" href="https://www.lrl.mn.gov/docs/2026/other/261376.pdf#page=19">Minnesota driver’s manual · parent curriculum <span>PDF · lrl.mn.gov</span></a></li></ul></article>
+<article id="mn_approved_parent_class_completed"><h3>Approved parent class completed</h3>
+<dl><div><dt>Total</dt><dd>40 h</dd></div><div><dt>Night</dt><dd>15 h</dd></div></dl>
+
+<p>Requires the approved parent course.</p>
+<ul><li><a class="source" href="https://www.lrl.mn.gov/docs/2026/other/261376.pdf#page=19">Minnesota driver’s manual · parent curriculum <span>PDF · lrl.mn.gov</span></a></li></ul></article>
+<div class="extra"><a class="source" href="https://www.revisor.mn.gov/statutes/cite/171.055">Minnesota Statutes § 171.055 <span>revisor.mn.gov</span></a></div></section>
+<section class="state" id="MS" aria-labelledby="title-MS" tabindex="-1">
+<header><span>MS</span><h2 id="title-MS">Mississippi</h2><a href="#browse" aria-label="Back to the state list from Mississippi">↑ All</a></header>
+<article id="ms_under_17_road_test_waiver"><h3>Under 17 road-test waiver</h3>
+<dl><div><dt>Total</dt><dd>50 h</dd></div></dl>
+<strong>Manual review required</strong>
+<p>Confirm waiver eligibility and current affidavit policy before applying this figure.</p>
+<ul><li><a class="source" href="https://www.driverservicebureau.dps.ms.gov/sites/default/files/2025-02/1.15.2025%20Revised%20MDPS%20Driver%27s%20Manual.pdf#page=15">Mississippi driver’s manual · 2025 edition <span>PDF · driverservicebureau.dps.ms.gov</span></a></li><li><a class="source" href="https://www.driverservicebureau.dps.ms.gov/sites/default/files/2026-12/12.8.2026_MDPS%20drivers%20manual_0.pdf#page=16">Mississippi driver’s manual · December 2026 edition <span>PDF · driverservicebureau.dps.ms.gov</span></a></li></ul></article>
+</section>
+<section class="state" id="MO" aria-labelledby="title-MO" tabindex="-1">
+<header><span>MO</span><h2 id="title-MO">Missouri</h2><a href="#browse" aria-label="Back to the state list from Missouri">↑ All</a></header>
+<article id="mo_intermediate_license"><h3>Intermediate license</h3>
+<dl><div><dt>Total</dt><dd>40 h</dd></div><div><dt>Night</dt><dd>10 h</dd></div></dl>
+
+<p>Supervised behind-the-wheel instruction.</p>
+<ul><li><a class="source" href="https://dor.mo.gov/driver-license/issuance/graduated-driver-license/parent-guardian-role.html">Missouri Department of Revenue · supervision <span>dor.mo.gov</span></a></li></ul></article>
+</section>
+<section class="state" id="MT" aria-labelledby="title-MT" tabindex="-1">
+<header><span>MT</span><h2 id="title-MT">Montana</h2><a href="#browse" aria-label="Back to the state list from Montana">↑ All</a></header>
+<article id="mt_graduated_license_supervised_phase"><h3>Graduated license supervised phase</h3>
+<dl><div><dt>Total</dt><dd>50 h</dd></div><div><dt>Night</dt><dd>10 h</dd></div></dl>
+
+<p>Check permit period and certification conditions.</p>
+<ul><li><a class="source" href="https://opi.mt.gov/Portals/182/Page%20Files/Driver%20Education/Curriculum/Resources%20and%20Extras/Montana-Driver-Manual.pdf?ver=2021-06-16-084448-473#page=16">Montana driver manual <span>PDF · opi.mt.gov</span></a></li><li><a class="source" href="https://opi.mt.gov/Portals/182/Page%20Files/Driver%20Education/TE%20Resources/MT-GDL-Factsheet-Log-2024.pdf?ver=2024-06-28-101931-053#page=1">Montana graduated license factsheet and log <span>PDF · opi.mt.gov</span></a></li></ul></article>
+</section>
+<section class="state" id="NE" aria-labelledby="title-NE" tabindex="-1">
+<header><span>NE</span><h2 id="title-NE">Nebraska</h2><a href="#browse" aria-label="Back to the state list from Nebraska">↑ All</a></header>
+<article id="ne_provisional_permit_certification_route"><h3>Provisional permit certification route</h3>
+<dl><div><dt>Total</dt><dd>50 h</dd></div><div><dt>Night</dt><dd>10 h</dd></div></dl>
+
+<p>Check the approved driver safety course pathway. Night is between sunset and sunrise.</p>
+<ul><li><a class="source" href="https://dmv.nebraska.gov/sites/dmv.nebraska.gov/files/doc/ParentsSupervisedDrivingProgram.pdf#page=22">Nebraska supervised driving guide <span>PDF · dmv.nebraska.gov</span></a></li><li><a class="source" href="https://dmv.nebraska.gov/dl/pop">Nebraska DMV provisional operator’s permit <span>dmv.nebraska.gov</span></a></li></ul></article>
+</section>
+<section class="state" id="NV" aria-labelledby="title-NV" tabindex="-1">
+<header><span>NV</span><h2 id="title-NV">Nevada</h2><a href="#browse" aria-label="Back to the state list from Nevada">↑ All</a></header>
+<article id="nv_standard_teen_practice"><h3>Standard teen practice</h3>
+<dl><div><dt>Total</dt><dd>50 h</dd></div><div><dt>Daytime</dt><dd>40 h</dd></div><div><dt>Night</dt><dd>10 h</dd></div></dl>
+<strong>Manual review required</strong>
+<p>DMV shows 40 day and 10 night. Confirm the daylight split with DMV.</p>
+<ul><li><a class="source" href="https://dmv.nv.gov/driveeduteens.htm">Nevada DMV · practice hours and limited course access <span>dmv.nv.gov</span></a></li><li><a class="source" href="https://dmv.nv.gov/pdfforms/qtall.pdf#page=2">Nevada DMV teen driving guide <span>PDF · dmv.nv.gov</span></a></li></ul></article>
+<article id="nv_limited_course_access_exception"><h3>Limited course access exception</h3>
+<dl><div><dt>Total</dt><dd>100 h</dd></div><div><dt>Night</dt><dd>10 h</dd></div></dl>
+<strong>Manual review required</strong>
+<p>Nevada DMV lists 100 hours including 10 at night and shows a 90 daytime / 10 nighttime breakdown. Confirm that the limited course access exception applies before using it.</p>
+<ul><li><a class="source" href="https://dmv.nv.gov/driveeduteens.htm">Nevada DMV · practice hours and limited course access <span>dmv.nv.gov</span></a></li><li><a class="source" href="https://dmv.nv.gov/pdfforms/qtall.pdf#page=2">Nevada DMV teen driving guide <span>PDF · dmv.nv.gov</span></a></li></ul></article>
+</section>
+<section class="state" id="NH" aria-labelledby="title-NH" tabindex="-1">
+<header><span>NH</span><h2 id="title-NH">New Hampshire</h2><a href="#browse" aria-label="Back to the state list from New Hampshire">↑ All</a></header>
+<article id="nh_under_18_additional_practice"><h3>Under 18 additional practice</h3>
+<dl><div><dt>Total</dt><dd>40 h</dd></div><div><dt>Night</dt><dd>10 h</dd></div></dl>
+
+<p>Additional supervised time outside formal training.</p>
+<ul><li><a class="source" href="https://www.gc.nh.gov/rules/state_agencies/saf-c1000.html">New Hampshire Saf-C 1000 · supervised practice <span>gc.nh.gov</span></a></li></ul></article>
+</section>
+<section class="state" id="NJ" aria-labelledby="title-NJ" tabindex="-1">
+<header><span>NJ</span><h2 id="title-NJ">New Jersey</h2><a href="#browse" aria-label="Back to the state list from New Jersey">↑ All</a></header>
+<article id="nj_qualifying_permit_under_21"><h3>Qualifying permit under 21</h3>
+<dl><div><dt>Total</dt><dd>50 h</dd></div><div><dt>Night</dt><dd>10 h</dd></div></dl>
+
+<p>Check the February 2025 permit transition and age at permit issuance.</p>
+<ul><li><a class="source" href="https://www.nj.gov/mvc/pdf/license/STKResourceGuide.pdf#page=12">New Jersey MVC graduated license guide <span>PDF · nj.gov</span></a></li><li><a class="source" href="https://www.nj.gov/mvc/pdf/license/STKResourceGuide2025.pdf#page=5">New Jersey MVC guide · 2025 update <span>PDF · nj.gov</span></a></li></ul></article>
+<div class="extra"><a class="source" href="https://nj.gov/mvc/press/archives/2025/01312025.htm">MVC · February 2025 permit transition <span>nj.gov</span></a></div></section>
+<section class="state" id="NM" aria-labelledby="title-NM" tabindex="-1">
+<header><span>NM</span><h2 id="title-NM">New Mexico</h2><a href="#browse" aria-label="Back to the state list from New Mexico">↑ All</a></header>
+<article id="nm_provisional_license"><h3>Provisional license</h3>
+<dl><div><dt>Total</dt><dd>50 h</dd></div><div><dt>Night</dt><dd>10 h</dd></div></dl>
+
+<p>Document practice in the graduated license log.</p>
+<ul><li><a class="source" href="https://www.mvd.newmexico.gov/nm-drivers-licenses-ids/drivers-license/apply-for-a-learners-permit/">New Mexico MVD learner and provisional licenses <span>mvd.newmexico.gov</span></a></li></ul></article>
+</section>
+<section class="state" id="NY" aria-labelledby="title-NY" tabindex="-1">
+<header><span>NY</span><h2 id="title-NY">New York</h2><a href="#browse" aria-label="Back to the state list from New York">↑ All</a></header>
+<article id="ny_junior_learner_permit"><h3>Junior learner permit</h3>
+<dl><div><dt>Total</dt><dd>50 h</dd></div><div><dt>Night</dt><dd>15 h</dd></div></dl>
+
+<p>Count after-sunset hours. Check the current MV-262 certificate.</p>
+<ul><li><a class="source" href="https://dmv.ny.gov/forms/mv262.pdf#page=1">New York DMV supervised driving certificate MV-262 <span>PDF · dmv.ny.gov</span></a></li></ul></article>
+</section>
+<section class="state" id="NC" aria-labelledby="title-NC" tabindex="-1">
+<header><span>NC</span><h2 id="title-NC">North Carolina</h2><a href="#browse" aria-label="Back to the state list from North Carolina">↑ All</a></header>
+<article id="nc_level_1_to_level_2"><h3>Level 1 to Level 2</h3>
+<dl><div><dt>Total</dt><dd>60 h</dd></div><div><dt>Night</dt><dd>10 h</dd></div></dl>
+
+<p>At most 10 hours per week count. Apply stage and weekly credit rules separately. Midnight Drive estimates each week from Monday through Sunday. The form does not define a start day. The current statute supersedes the guide’s older Level 3 log instructions.</p>
+<ul><li><a class="source" href="https://www.ncdot.gov/dmv/license-id/driver-licenses/new-drivers/Documents/supervised-driving.pdf#page=23">NCDMV supervised driving guide · learner stage <span>PDF · ncdot.gov</span></a></li><li><a class="source" href="https://www.ncdot.gov/dmv/license-id/driver-licenses/new-drivers/Documents/supervised-driving.pdf#page=22">NCDMV supervised driving guide · practice log <span>PDF · ncdot.gov</span></a></li><li><a class="source" href="https://www.ncdot.gov/dmv/downloads/Documents/DL-4A.pdf">NCDMV form DL-4A · weekly credit <span>PDF · ncdot.gov</span></a></li></ul></article>
+<article id="nc_level_2_to_level_3"><h3>Level 2 to Level 3</h3>
+
+
+<p>The former additional 12-hour/6-night-hour driving log was repealed effective September 30, 2025 (S.L. 2025-91, section 2). No current additional driving-hour target is specified here. Holding periods, violation history and other Level 3 conditions still require review. This does not establish eligibility.</p>
+<ul><li><a class="source" href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_20/GS_20-11.html">North Carolina General Statutes § 20-11 · current law <span>ncleg.gov</span></a></li></ul></article>
+</section>
+<section class="state" id="ND" aria-labelledby="title-ND" tabindex="-1">
+<header><span>ND</span><h2 id="title-ND">North Dakota</h2><a href="#browse" aria-label="Back to the state list from North Dakota">↑ All</a></header>
+<article id="nd_permit_holder_under_16"><h3>Permit holder under 16</h3>
+<dl><div><dt>Total</dt><dd>50 h</dd></div></dl>
+
+<p>Night and varied driving conditions are required. Check the full list with the state.</p>
+<ul><li><a class="source" href="https://www.dot.nd.gov/sites/www/files/documents/Drivers%20-%20documents/noncommercial-manual.pdf#page=49">North Dakota noncommercial driver manual <span>PDF · dot.nd.gov</span></a></li><li><a class="source" href="https://www.visionzero.nd.gov/reaching-zero/road-users/young-drivers">North Dakota Vision Zero · young drivers <span>visionzero.nd.gov</span></a></li></ul></article>
+</section>
+<section class="state" id="OH" aria-labelledby="title-OH" tabindex="-1">
+<header><span>OH</span><h2 id="title-OH">Ohio</h2><a href="#browse" aria-label="Back to the state list from Ohio">↑ All</a></header>
+<article id="oh_teen_probationary_license"><h3>Teen probationary license</h3>
+<dl><div><dt>Total</dt><dd>50 h</dd></div><div><dt>Night</dt><dd>10 h</dd></div></dl>
+
+<p>Check affidavit and driver training requirements.</p>
+<ul><li><a class="source" href="https://codes.ohio.gov/ohio-revised-code/section-4507.21">Ohio Revised Code § 4507.21 <span>codes.ohio.gov</span></a></li></ul></article>
+</section>
+<section class="state" id="OK" aria-labelledby="title-OK" tabindex="-1">
+<header><span>OK</span><h2 id="title-OK">Oklahoma</h2><a href="#browse" aria-label="Back to the state list from Oklahoma">↑ All</a></header>
+<article id="ok_learner_to_intermediate"><h3>Learner to intermediate</h3>
+<dl><div><dt>Total</dt><dd>50 h</dd></div><div><dt>Night</dt><dd>10 h</dd></div></dl>
+
+<p>Use an eligible supervising driver.</p>
+<ul><li><a class="source" href="https://oklahoma.gov/content/dam/ok/en/health/health2/aem-documents/prevention-and-preparedness/injury-prevention/motor-vehicle-safety/teen-driver-safety/GDL-BiFold_111522_E.pdf#page=2">Oklahoma graduated licensing brochure <span>PDF · oklahoma.gov</span></a></li></ul></article>
+<div class="extra"><a class="source" href="https://oklahoma.gov/service/all-pages/learner-permit.html">Service Oklahoma learner permit <span>oklahoma.gov</span></a></div></section>
+<section class="state" id="OR" aria-labelledby="title-OR" tabindex="-1">
+<header><span>OR</span><h2 id="title-OR">Oregon</h2><a href="#browse" aria-label="Back to the state list from Oregon">↑ All</a></header>
+<article id="or_standard_teen_route"><h3>Standard teen route</h3>
+<dl><div><dt>Total</dt><dd>100 h</dd></div></dl>
+
+<p>Use without the approved driver education credit.</p>
+<ul><li><a class="source" href="https://www.oregon.gov/ODOT/DMV/TEEN/pages/license.aspx">Oregon DMV teen license requirements <span>oregon.gov</span></a></li></ul></article>
+<article id="or_approved_driver_education_passed"><h3>Approved driver education passed</h3>
+<dl><div><dt>Total</dt><dd>50 h</dd></div></dl>
+
+<p>Select only after passing an approved course.</p>
+<ul><li><a class="source" href="https://www.oregon.gov/ODOT/DMV/TEEN/pages/license.aspx">Oregon DMV teen license requirements <span>oregon.gov</span></a></li></ul></article>
+</section>
+<section class="state" id="PA" aria-labelledby="title-PA" tabindex="-1">
+<header><span>PA</span><h2 id="title-PA">Pennsylvania</h2><a href="#browse" aria-label="Back to the state list from Pennsylvania">↑ All</a></header>
+<article id="pa_junior_passenger_vehicle_license"><h3>Junior passenger vehicle license</h3>
+<dl><div><dt>Total</dt><dd>65 h</dd></div><div><dt>Night</dt><dd>10 h</dd></div><div><dt>Inclement weather</dt><dd>5 h</dd></div></dl>
+
+<p>Includes five hours in inclement weather. Weather tags alone cannot establish minutes.</p>
+<ul><li><a class="source" href="https://www.pa.gov/content/dam/copapwp-pagov/en/penndot/documents/public/dvspubsforms/bdl/bdl-form/dl-180c.pdf#page=1">PennDOT parent certification DL-180C <span>PDF · pa.gov</span></a></li></ul></article>
+<div class="extra"><a class="source" href="https://www.pa.gov/services/dmv/get-a-driver-license">Pennsylvania driver licensing steps <span>pa.gov</span></a></div></section>
+<section class="state" id="RI" aria-labelledby="title-RI" tabindex="-1">
+<header><span>RI</span><h2 id="title-RI">Rhode Island</h2><a href="#browse" aria-label="Back to the state list from Rhode Island">↑ All</a></header>
+<article id="ri_under_18_supervised_practice"><h3>Under 18 supervised practice</h3>
+<dl><div><dt>Total</dt><dd>50 h</dd></div><div><dt>Night</dt><dd>10 h</dd></div></dl>
+
+<p>Confirm eligible supervisors and documentation.</p>
+<ul><li><a class="source" href="https://dmv.ri.gov/sites/g/files/xkgbur556/files/documents/guides/SupervisedDrivingProgram.pdf#page=28">Rhode Island DMV supervised driving guide <span>PDF · dmv.ri.gov</span></a></li></ul></article>
+<div class="extra"><a class="source" href="https://webserver.rilegislature.gov/statutes/TITLE31/31-10/31-10-6.htm">Rhode Island law § 31-10-6 <span>webserver.rilegislature.gov</span></a></div></section>
+<section class="state" id="SC" aria-labelledby="title-SC" tabindex="-1">
+<header><span>SC</span><h2 id="title-SC">South Carolina</h2><a href="#browse" aria-label="Back to the state list from South Carolina">↑ All</a></header>
+<article id="sc_conditional_or_special_restricted_license"><h3>Conditional or special restricted license</h3>
+<dl><div><dt>Total</dt><dd>40 h</dd></div><div><dt>Night</dt><dd>10 h</dd></div></dl>
+
+<p>Count darkness for the 10-hour component.</p>
+<ul><li><a class="source" href="https://www.dmv.sc.gov/driver-services/drivers-license/teenage-drivers">South Carolina DMV teenage drivers <span>dmv.sc.gov</span></a></li></ul></article>
+</section>
+<section class="state" id="SD" aria-labelledby="title-SD" tabindex="-1">
+<header><span>SD</span><h2 id="title-SD">South Dakota</h2><a href="#browse" aria-label="Back to the state list from South Dakota">↑ All</a></header>
+<article id="sd_instruction_permit"><h3>Instruction permit</h3>
+<dl><div><dt>Total</dt><dd>50 h</dd></div><div><dt>Night</dt><dd>10 h</dd></div><div><dt>Inclement weather</dt><dd>10 h</dd></div></dl>
+
+<p>Includes 10 hours in inclement weather and 10 after dark. Record actual qualifying minutes.</p>
+<ul><li><a class="source" href="https://www.sd.gov/sys_attachment.do?sys_id=da62dd3647806e10237fbd51026d43c6#page=1">South Dakota supervised driving affidavit <span>PDF · sd.gov</span></a></li></ul></article>
+</section>
+<section class="state" id="TN" aria-labelledby="title-TN" tabindex="-1">
+<header><span>TN</span><h2 id="title-TN">Tennessee</h2><a href="#browse" aria-label="Back to the state list from Tennessee">↑ All</a></header>
+<article id="tn_intermediate_restricted_license"><h3>Intermediate restricted license</h3>
+<dl><div><dt>Total</dt><dd>50 h</dd></div><div><dt>Night</dt><dd>10 h</dd></div></dl>
+
+<p>Check certification instructions.</p>
+<ul><li><a class="source" href="https://www.tn.gov/content/dam/tn/safety/documents/DL_Manual.pdf#page=34">Tennessee driver license manual <span>PDF · tn.gov</span></a></li></ul></article>
+<div class="extra"><a class="source" href="https://www.tn.gov/content/dam/tn/safety/documents/gdl50hrcertificate.pdf">Tennessee certification SF-1256 <span>PDF · tn.gov</span></a></div></section>
+<section class="state" id="TX" aria-labelledby="title-TX" tabindex="-1">
+<header><span>TX</span><h2 id="title-TX">Texas</h2><a href="#browse" aria-label="Back to the state list from Texas">↑ All</a></header>
+<article id="tx_teen_additional_driving_practice"><h3>Teen additional driving practice</h3>
+<dl><div><dt>Total</dt><dd>30 h</dd></div><div><dt>Night</dt><dd>10 h</dd></div></dl>
+
+<p>Credit at most one hour per day toward the 30-hour practice log.</p>
+<ul><li><a class="source" href="https://www.dps.texas.gov/section/driver-license/texas-provisional-license-teen">Texas DPS provisional license requirements <span>dps.texas.gov</span></a></li><li><a class="source" href="https://www.tdlr.texas.gov/driver/files/texas%2030-hour%20behind-the-wheel%20guide.pdf#page=30">Texas TDLR guided practice log <span>PDF · tdlr.texas.gov</span></a></li><li><a class="source" href="https://www.tdlr.texas.gov/driver/files/texas%2030-hour%20behind-the-wheel%20guide.pdf">Texas TDLR guide · daily credit <span>PDF · tdlr.texas.gov</span></a></li></ul></article>
+</section>
+<section class="state" id="UT" aria-labelledby="title-UT" tabindex="-1">
+<header><span>UT</span><h2 id="title-UT">Utah</h2><a href="#browse" aria-label="Back to the state list from Utah">↑ All</a></header>
+<article id="ut_under_18_practice"><h3>Under 18 practice</h3>
+<dl><div><dt>Total</dt><dd>40 h</dd></div><div><dt>Night</dt><dd>10 h</dd></div></dl>
+
+<p>Count night hours after sunset. Check applicable course credit.</p>
+<ul><li><a class="source" href="https://dld.utah.gov/driver-ed-15-18/">Utah Driver License Division · ages 15–18 <span>dld.utah.gov</span></a></li><li><a class="source" href="https://le.utah.gov/Session/2026/bills/enrolled/SB0022.pdf#page=5">Utah SB 22 · 2026 enrolled bill <span>PDF · le.utah.gov</span></a></li></ul></article>
+</section>
+<section class="state" id="VT" aria-labelledby="title-VT" tabindex="-1">
+<header><span>VT</span><h2 id="title-VT">Vermont</h2><a href="#browse" aria-label="Back to the state list from Vermont">↑ All</a></header>
+<article id="vt_junior_license"><h3>Junior license</h3>
+<dl><div><dt>Total</dt><dd>40 h</dd></div><div><dt>Night</dt><dd>10 h</dd></div></dl>
+
+<p>Additional practice beyond formal training.</p>
+<ul><li><a class="source" href="https://dmv.vermont.gov/licenses/types-of-licenses-ids/junior-drivers-license/graduated-license-laws">Vermont DMV graduated license laws <span>dmv.vermont.gov</span></a></li></ul></article>
+<div class="extra"><a class="source" href="https://legislature.vermont.gov/statutes/section/23/009/00607">Vermont Statutes, Title 23 § 607 <span>legislature.vermont.gov</span></a></div></section>
+<section class="state" id="VA" aria-labelledby="title-VA" tabindex="-1">
+<header><span>VA</span><h2 id="title-VA">Virginia</h2><a href="#browse" aria-label="Back to the state list from Virginia">↑ All</a></header>
+<article id="va_under_18"><h3>Under 18</h3>
+<dl><div><dt>Total</dt><dd>45 h</dd></div><div><dt>After sunset</dt><dd>15 h</dd></div></dl>
+
+<p>Count after-sunset minutes within the total.</p>
+<ul><li><a class="source" href="https://law.lis.virginia.gov/vacode/title46.2/chapter3/section46.2-335/">Virginia Code § 46.2-335 <span>law.lis.virginia.gov</span></a></li></ul></article>
+</section>
+<section class="state" id="WA" aria-labelledby="title-WA" tabindex="-1">
+<header><span>WA</span><h2 id="title-WA">Washington</h2><a href="#browse" aria-label="Back to the state list from Washington">↑ All</a></header>
+<article id="wa_ages_16_and_17"><h3>Ages 16 and 17</h3>
+<dl><div><dt>Total</dt><dd>50 h</dd></div><div><dt>Daytime</dt><dd>40 h</dd></div><div><dt>Night</dt><dd>10 h</dd></div></dl>
+
+<p>Require at least 40 daylight and 10 night hours independently.</p>
+<ul><li><a class="source" href="https://dol.wa.gov/driver-licenses-and-permits/get-your-first-license-or-permit/driver-license-application-ages-16-17">Washington DOL · ages 16–17 <span>dol.wa.gov</span></a></li></ul></article>
+</section>
+<section class="state" id="WV" aria-labelledby="title-WV" tabindex="-1">
+<header><span>WV</span><h2 id="title-WV">West Virginia</h2><a href="#browse" aria-label="Back to the state list from West Virginia">↑ All</a></header>
+<article id="wv_level_2_supervised_log_route"><h3>Level 2 supervised log route</h3>
+<dl><div><dt>Total</dt><dd>50 h</dd></div><div><dt>Night</dt><dd>10 h</dd></div></dl>
+
+<p>Check whether a qualifying state-approved driver education course replaces the log.</p>
+<ul><li><a class="source" href="https://webapps.transportation.wv.gov/TWS/WVDOTDocumentStorageMigration/PDF/Transportation/DMV/DMVFormSearch/Drivers_Licensing_Handbook_web.pdf#page=20">West Virginia DMV licensing handbook <span>PDF · webapps.transportation.wv.gov</span></a></li></ul></article>
+<div class="extra"><a class="source" href="https://code.wvlegislature.gov/17B-2-3A/">West Virginia Code § 17B-2-3a <span>code.wvlegislature.gov</span></a></div></section>
+<section class="state" id="WI" aria-labelledby="title-WI" tabindex="-1">
+<header><span>WI</span><h2 id="title-WI">Wisconsin</h2><a href="#browse" aria-label="Back to the state list from Wisconsin">↑ All</a></header>
+<article id="wi_teen_probationary_license"><h3>Teen probationary license</h3>
+<dl><div><dt>Total</dt><dd>50 h</dd></div><div><dt>Night</dt><dd>10 h</dd></div></dl>
+
+<p>Use eligible supervised practice.</p>
+<ul><li><a class="source" href="https://wisconsindot.gov/pages/dmv/teen-driver/teen-sfty/index.aspx">Wisconsin DOT teen driver safety <span>wisconsindot.gov</span></a></li></ul></article>
+</section>
+<section class="state" id="WY" aria-labelledby="title-WY" tabindex="-1">
+<header><span>WY</span><h2 id="title-WY">Wyoming</h2><a href="#browse" aria-label="Back to the state list from Wyoming">↑ All</a></header>
+<article id="wy_intermediate_permit"><h3>Intermediate permit</h3>
+<dl><div><dt>Total</dt><dd>50 h</dd></div><div><dt>Night</dt><dd>10 h</dd></div></dl>
+
+<p>Log actual behind-the-wheel practice.</p>
+<ul><li><a class="source" href="https://www.dot.state.wy.us/home/driver_license_records/driver-license/learner-permits.html">Wyoming DOT learner permits <span>dot.state.wy.us</span></a></li></ul></article>
+</section></div>
+</main>
+<footer>Midnight Drive · Bereluma Digital &nbsp; <a href="#browse">Back to the state list</a></footer>
+<script>
+const input=document.getElementById('query');
+const cards=Array.from(document.querySelectorAll('.state'));
+const jumps=Array.from(document.querySelectorAll('nav a'));
+function filterStates(){
+  const q=input.value.toLowerCase().replace(/\./g,'').trim();
+  const exact=cards.some(card=>card.id.toLowerCase()===q);
+  let count=0;
+  cards.forEach((card,i)=>{
+    const name=card.querySelector('h2').textContent.toLowerCase();
+    const shown=exact ? card.id.toLowerCase()===q : !q || name.includes(q) || (card.id==='DC' && q.replace(/,/g,'')==='washington dc');
+    card.hidden=jumps[i].hidden=!shown;
+    if(shown) count++;
+  });
+  document.getElementById('matches').textContent=count===0?'No match. Check the spelling or choose Show all.':count+' of '+cards.length+' shown';
+}
+input.addEventListener('input',filterStates);
+document.getElementById('clear').addEventListener('click',()=>{input.value='';filterStates();input.focus()});
+window.addEventListener('hashchange',()=>{
+  const dest=document.getElementById(location.hash.slice(1));
+  if(dest && dest.closest('.state[hidden]')){input.value='';filterStates();dest.scrollIntoView()}
+});
+document.getElementById('search').hidden=false;
+filterStates();
+</script>
+</body>
+</html>

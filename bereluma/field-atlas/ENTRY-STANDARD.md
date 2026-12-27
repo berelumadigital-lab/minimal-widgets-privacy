@@ -15,3 +15,9 @@ Glasswing Pilgrim (FL-W001) is the editorial and visual reference for new entrie
 
 ## Technical
 Reuse atlas.css and share.js (make sharing read the document title rather than a fixed creature name). Use static HTML with no runtime dependency or trackers. Use optimized WebP images, typically 1440x810, target under 220 KiB each where quality permits; reuse identical assets in galleries, not copies. Keep unoptimized sources outside the published Web directory. Future interactive 3D is optional and separate, load only after explicit player action and benchmark first. Keep existing stable paths. Test all images, links and responsive layout on phone/tablet/desktop before acceptance; check deployment after commit.
+
+## Spoiler-conscious public discovery
+- Public entry index shows generic category/region hints only until a visitor deliberately expands a reveal control. No species image, name, silhouette or revealing social preview by default. Future entries can use the same native details disclosure.
+- Direct species URLs remain stable for future in-game cards. A player who deliberately visits or shares a direct page can see it. Species pages request no indexing; that does not constitute access control, and search engines may not honor it instantly.
+- Do not require an account or imply the public site knows a player's save. True per-player gating needs authenticated server-side access and is a separate future project.
+- Game integration remains pending: reveal card link/QR only after species identification is earned according to authoritative save state; progressive research unlocks, photo scores, medals and exclusive content stay in-game until an authorized, privacy-safe sharing design is implemented. Do not publish exclusive rewards prematurely.

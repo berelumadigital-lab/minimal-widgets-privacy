@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#080f1c">
+<meta name="description" content="The workshop is closing for the evening. Would you mind turning off the lights? An interactive story from What We Built.">
+<link rel="canonical" href="https://berelumadigital-lab.github.io/minimal-widgets-privacy/bereluma/what-we-built/goodnight-forge/">
+<meta property="og:title" content="Goodnight, Forge · Little Moments from What We Built">
+<meta property="og:description" content="The workshop is closing for the evening. Would you mind turning off the lights?">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://berelumadigital-lab.github.io/minimal-widgets-privacy/bereluma/what-we-built/goodnight-forge/">
+<meta property="og:image" content="https://berelumadigital-lab.github.io/minimal-widgets-privacy/bereluma/what-we-built/goodnight-forge/work.webp">
+<meta property="og:image:alt" content="Forge at his workbench beneath a starlit window.">
+<title>Goodnight, Forge · What We Built</title>
+<link rel="icon" href="../../assets/bereluma-mark.webp">
+<link rel="stylesheet" href="story.css">
+</head>
+<body>
+<svg aria-hidden="true" class="defs" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<symbol id="back" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></symbol>
+<symbol id="volume" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zM16 9q3 3 0 6m3-9q6 6 0 12"/></symbol>
+<symbol id="mute" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zM17 10l5 5m0-5-5 5"/></symbol>
+<symbol id="gear" viewBox="0 0 24 24"><path d="M3 8h9m4 0h5M3 16h4m4 0h10"/><circle cx="14" cy="8" r="2.2"/><circle cx="9" cy="16" r="2.2"/></symbol>
+<symbol id="lamp" viewBox="0 0 24 24"><path d="M8 16c0-2-3-3-3-7a7 7 0 0114 0c0 4-3 5-3 7zM9 19h6m-5 3h4M12 15V9"/></symbol>
+<symbol id="reset-icon" viewBox="0 0 24 24"><path d="M4 5v6h6M4 11a8 8 0 1 1 1.5 6.2"/></symbol>
+</defs>
+</svg>
+<main id="story" aria-labelledby="title">
+<nav>
+<a href="../../#what-we-built" id="collectionLink"><svg><use href="#back"/></svg>Little Moments</a>
+<div class="settings">
+<button id="sound" aria-pressed="true"><svg><use id="soundIcon" href="#volume"/></svg><span id="soundText">Sound on</span></button>
+<button id="options" aria-label="Playback settings" aria-expanded="false" aria-controls="choices"><svg><use href="#gear"/></svg></button>
+<div id="choices" hidden>
+<label><input id="reduced" type="checkbox"> Reduce motion</label>
+<label><input id="captions" type="checkbox"> Sound descriptions</label>
+<label><input id="type" type="checkbox"> Plain text journal</label>
+</div>
+</div>
+</nav>
+<div class="stage" id="stage">
+<div id="view" role="img" aria-label="Forge working on a brass gear between two workshop lamps.">
+  <video muted loop playsinline disablepictureinpicture aria-hidden="true" preload="auto" src="work.mp4" poster="work.webp"></video>
+  <video playsinline disablepictureinpicture aria-hidden="true" preload="auto" src="night.mp4"></video>
+  <video playsinline disablepictureinpicture aria-hidden="true" preload="none" src="reply.mp4"></video>
+  <video playsinline disablepictureinpicture aria-hidden="true" preload="none" src="wake.mp4"></video>
+  <img id="still" src="work.webp" width="900" height="600" alt="" fetchpriority="high">
+</div>
+<span id="ring" hidden></span>
+<button id="lever" aria-label="Workshop lamp switch" disabled title="Turn off the lights" aria-pressed="true"></button>
+<div id="capt" hidden></div>
+</div>
+<div class="info">
+<div><div class="eyebrow">What We Built <i></i> Workshop</div>
+<h1 id="title" tabindex="-1">Goodnight, Forge</h1>
+<div id="status" role="status">It’s getting late.</div></div>
+<div class="actions">
+<button id="knock" class="gold" aria-keyshortcuts="Space" hidden>Knock</button>
+<button id="light" class="gold" disabled><svg><use href="#lamp"/></svg><span id="lampText">Turn off the lights</span></button>
+</div></div>
+<div class="sr" id="describe" role="status" aria-live="polite"></div>
+<aside id="entry" hidden aria-labelledby="journal">
+ <div class="stamp" id="journal">Myra’s Journal</div>
+ <p>I was halfway to the door when I heard it.</p>
+ <p>Two little taps.</p>
+ <p>I went back and said goodnight.</p>
+ <div class="signature">— Myra</div>
+</aside>
+<footer><span id="foot">Bereluma Digital</span><button id="reset"><svg><use href="#reset-icon"/></svg>Start over</button></footer>
+</main>
+<noscript>Enable JavaScript to visit Forge’s workshop.</noscript>
+<script src="workshop.js"></script>
+</body>
+</html>

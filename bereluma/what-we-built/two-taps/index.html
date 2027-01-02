@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Two Taps · What We Built · Bereluma Digital</title>
+<meta name="theme-color" content="#0a121a">
+<meta name="description" content="Spend a quiet moment at the workbench with Forge, a little four-armed robot from What We Built. Give the bench two taps.">
+<link rel="canonical" href="https://berelumadigital-lab.github.io/minimal-widgets-privacy/bereluma/what-we-built/two-taps/">
+<meta property="og:title" content="Two Taps · What We Built">
+<meta property="og:description" content="Forge is still at his workbench. Try knocking twice.">
+<meta property="og:site_name" content="Bereluma Digital">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://berelumadigital-lab.github.io/minimal-widgets-privacy/bereluma/what-we-built/two-taps/">
+<meta property="og:image" content="https://berelumadigital-lab.github.io/minimal-widgets-privacy/bereluma/what-we-built/two-taps/forge.webp">
+<meta property="og:image:alt" content="Forge at his workbench at dusk">
+<link rel="icon" type="image/webp" href="../../assets/bereluma-mark.webp">
+<link rel="preload" href="forge.webp" as="image">
+<link rel="stylesheet" href="workshop.css">
+<script src="stage.js" defer></script>
+<script src="workshop.js" defer></script>
+</head>
+<body>
+<main>
+<header><a class="brand" href="../../#what-we-built" aria-label="Back to What We Built at Bereluma Digital"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M9 3 2 10l7 7M2 10h16"/></svg><span>What We Built <small>Workshop</small></span></a><div class="opts"><button id="motion" class="action" aria-pressed="false">Reduce motion</button><button id="sound" class="action" aria-pressed="true">Sound on</button></div></header>
+<button id="bench" aria-disabled="true" aria-label="Knock on Forge’s workbench" aria-describedby="status"><canvas width="756" height="504" aria-hidden="true"></canvas></button>
+<div class="band"><div><h1>Two Taps</h1><div id="status" role="status">Getting the bench ready…</div></div><button id="tap" aria-keyshortcuts="Space" aria-label="Knock on the bench" aria-disabled="true">Knock</button></div>
+<aside hidden id="entry" aria-label="Myra’s Journal" aria-live="polite"><div class="kicker">Myra’s Journal</div><p class="note">Jonas always taps twice before he leaves.<br>Tonight, Forge did it first.</p><div class="sign">— Myra</div></aside>
+<footer><span>Tap, click or press Space</span><button class="action" id="reset">Start over</button></footer>
+</main>
+<noscript>Enable JavaScript to knock on Forge’s bench.</noscript>
+</body>
+</html>
